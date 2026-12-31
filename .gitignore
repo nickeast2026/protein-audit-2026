@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+example-output/
+protein_audit_test_*/
+*.log
+.env
+
+external-inputs/
+/validation/cluster-disjoint-retrain-0.24/developability/prospective-97-leakage.json
