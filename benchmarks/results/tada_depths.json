@@ -1,0 +1,68 @@
+{
+  "scope": "single-scaffold exploratory fixed-split transfer; no full ensemble or independent homology clearance; no candidates exported",
+  "split_sizes": [
+    256429,
+    45208,
+    108232
+  ],
+  "exact_overlap": 0,
+  "common_rankable_test_n": 108228,
+  "rankable_fraction": 0.9999630423534629,
+  "eligible_mutation_count_n": 108228,
+  "native_head_checks": 40,
+  "reference": "training-only per-position modal canonical residue, deterministic alphabetical ties; not asserted WT",
+  "reference_sha256": "2fedd85eecdf55eb6630e1841f7cc38af63c43046ddcf01a9e1119a79891993c",
+  "model_id": "proteingym-v1.3-similarity-components-endpoint-hgb-v2",
+  "model_sha256": "c645177e1ef8703a7bc47397207c02363e329737646dd947c1138b6d7eb3d141",
+  "top_5pct_cutoff": 2.276916768344899,
+  "random_prevalence": 0.05000554385186828,
+  "methods": {
+    "frozen_global_head": {
+      "spearman": 0.005180524086922012,
+      "auc_top_5pct": 0.49740970724127703,
+      "expected_hit_rate": {
+        "24": 0.0,
+        "48": 0.0,
+        "96": 0.02,
+        "384": 0.032140456989247314
+      }
+    },
+    "blosum62_delta": {
+      "spearman": -0.0025003477866580056,
+      "auc_top_5pct": 0.4935269629121255,
+      "expected_hit_rate": {
+        "24": 0.12037037037037036,
+        "48": 0.09953703703703703,
+        "96": 0.06981981981981981,
+        "384": 0.05854552469135802
+      }
+    },
+    "training_library_frequency": {
+      "spearman": 0.07962417460805998,
+      "auc_top_5pct": 0.4821769344799593,
+      "expected_hit_rate": {
+        "24": 0.125,
+        "48": 0.08333333333333333,
+        "96": 0.052083333333333336,
+        "384": 0.033854166666666664
+      }
+    },
+    "frozen_head_plus_library_frequency": {
+      "spearman": 0.05236429083737942,
+      "auc_top_5pct": 0.48883594034127564,
+      "expected_hit_rate": {
+        "24": 0.041666666666666664,
+        "48": 0.08333333333333333,
+        "96": 0.07291666666666667,
+        "384": 0.046875
+      }
+    }
+  },
+  "uncertainty": "one scaffold, correlated sequences; descriptive results only; no row-wise CI",
+  "resource_measurement": {
+    "wall_seconds": 31.28304439992644,
+    "peak_ram_bytes": null,
+    "scope": "whole analysis including CSV load and feature generation; not separately timed model inference"
+  },
+  "library_frequency_note": "Counts from unlabelled engineered training library, not natural MSA; exploratory rank blend, not shipped ensemble."
+}

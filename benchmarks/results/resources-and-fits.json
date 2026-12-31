@@ -1,0 +1,67 @@
+{
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "threads": "1",
+  "matching": "exact assay, mutation, endpoint, labels and numeric targets",
+  "status": "Matched refits use the historical development partitions.",
+  "tie_break": "mutation identifier ascending within equal scores",
+  "configurations": {
+    "structure_only": {
+      "fit_seconds": 11.527102899970487,
+      "inference_seconds": 1.3836956000886858,
+      "peak_process_ram_bytes": null,
+      "features": 41,
+      "pooled_auc": 0.7166878662853093
+    },
+    "evolution_only": {
+      "fit_seconds": 6.142980000004172,
+      "inference_seconds": 1.0138785999733955,
+      "peak_process_ram_bytes": null,
+      "features": 18,
+      "pooled_auc": 0.6870975051833895
+    },
+    "sequence_structure": {
+      "fit_seconds": 52.39329719997477,
+      "inference_seconds": 4.062351500033401,
+      "peak_process_ram_bytes": null,
+      "features": 195,
+      "pooled_auc": 0.726851096497507
+    },
+    "sequence_evolution": {
+      "fit_seconds": 40.17951169994194,
+      "inference_seconds": 3.4420469000469893,
+      "peak_process_ram_bytes": null,
+      "features": 172,
+      "pooled_auc": 0.7330882083199498
+    },
+    "structure_evolution": {
+      "fit_seconds": 18.18312329996843,
+      "inference_seconds": 2.1109050000086427,
+      "peak_process_ram_bytes": null,
+      "features": 59,
+      "pooled_auc": 0.7406496675242958
+    },
+    "sequence_structure_evolution": {
+      "fit_seconds": 54.58756599994376,
+      "inference_seconds": 4.716276100021787,
+      "peak_process_ram_bytes": null,
+      "features": 213,
+      "pooled_auc": 0.751066580910551
+    },
+    "esm_only": {
+      "fit_seconds": 4.838832599925809,
+      "inference_seconds": 1.0108600999228656,
+      "peak_process_ram_bytes": null,
+      "features": 6,
+      "pooled_auc": 0.6938063363916277
+    },
+    "matched_complete_assisted": {
+      "fit_seconds": 57.6958949000109,
+      "inference_seconds": 6.3574608999770135,
+      "peak_process_ram_bytes": null,
+      "features": 219,
+      "pooled_auc": 0.755900917811998
+    }
+  },
+  "memory_measurement_status": "Separate process-memory measurements are reported in measured-resources.json."
+}

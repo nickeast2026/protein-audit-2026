@@ -1,0 +1,184 @@
+{
+  "input_sha256": {
+    "constructs_protein.fasta.gz": "b15a6c5d2e1660861c2ce213e6b4414966f114085b440e687167db83ba96c5b0",
+    "construct_expression.xlsx": "ef4b4cc410e5792999dbd352cc0bd843a865399646d43064f5ffcc32c37ea8d7"
+  },
+  "construct_ids_match": true,
+  "unique_sequences": 97,
+  "label_counts": {
+    "experiment_1": {
+      "Ambigous": 6,
+      "Not Passed": 37,
+      "Passed": 47,
+      "Ambigous (passed)": 5,
+      "Ambigous/Passed": 1,
+      "Passed (ambigous)": 1
+    },
+    "experiment_2": {
+      "Passed": 49,
+      "Not Passed": 37,
+      "Not passed (size)": 1,
+      "Failed in run": 1,
+      "Ambigous": 8,
+      "Not Pased": 1
+    }
+  },
+  "scopes": {
+    "all_97": {
+      "both_exact_passed": {
+        "n": 97,
+        "positives": 46,
+        "auc": {
+          "package": 0.8126598465473146,
+          "rp3net": 0.829070758738278,
+          "blend": 0.8642369991474851
+        },
+        "precision": {
+          "0.25": {
+            "package": 0.875,
+            "rp3net": 0.7083333333333334,
+            "blend": 0.7916666666666666
+          },
+          "0.5": {
+            "package": 0.6875,
+            "rp3net": 0.7291666666666666,
+            "blend": 0.8125
+          }
+        },
+        "package_minus_rp3net_quartile_bootstrap_95": [
+          -0.08333333333333337,
+          0.33333333333333337
+        ]
+      },
+      "first_exact_passed": {
+        "n": 97,
+        "positives": 47,
+        "auc": {
+          "package": 0.8070212765957446,
+          "rp3net": 0.8187234042553192,
+          "blend": 0.8538297872340426
+        },
+        "precision": {
+          "0.25": {
+            "package": 0.875,
+            "rp3net": 0.7083333333333334,
+            "blend": 0.7916666666666666
+          },
+          "0.5": {
+            "package": 0.6875,
+            "rp3net": 0.7291666666666666,
+            "blend": 0.8125
+          }
+        },
+        "package_minus_rp3net_quartile_bootstrap_95": [
+          -0.08333333333333337,
+          0.33333333333333337
+        ]
+      },
+      "either_exact_passed": {
+        "n": 97,
+        "positives": 50,
+        "auc": {
+          "package": 0.8206382978723404,
+          "rp3net": 0.8540425531914894,
+          "blend": 0.8825531914893617
+        },
+        "precision": {
+          "0.25": {
+            "package": 0.9166666666666666,
+            "rp3net": 0.7916666666666666,
+            "blend": 0.8333333333333334
+          },
+          "0.5": {
+            "package": 0.7291666666666666,
+            "rp3net": 0.7916666666666666,
+            "blend": 0.875
+          }
+        },
+        "package_minus_rp3net_quartile_bootstrap_95": [
+          -0.125,
+          0.29166666666666663
+        ]
+      }
+    },
+    "archived_exclusion_93": {
+      "both_exact_passed": {
+        "n": 93,
+        "positives": 46,
+        "auc": {
+          "package": 0.8050416281221091,
+          "rp3net": 0.8149861239592969,
+          "blend": 0.8533765032377428
+        },
+        "precision": {
+          "0.25": {
+            "package": 0.8695652173913043,
+            "rp3net": 0.6956521739130435,
+            "blend": 0.782608695652174
+          },
+          "0.5": {
+            "package": 0.6956521739130435,
+            "rp3net": 0.7608695652173914,
+            "blend": 0.8043478260869565
+          }
+        },
+        "package_minus_rp3net_quartile_bootstrap_95": [
+          -0.08695652173913038,
+          0.34782608695652173
+        ]
+      },
+      "first_exact_passed": {
+        "n": 93,
+        "positives": 47,
+        "auc": {
+          "package": 0.7994912118408881,
+          "rp3net": 0.8038852913968547,
+          "blend": 0.8427382053654024
+        },
+        "precision": {
+          "0.25": {
+            "package": 0.8695652173913043,
+            "rp3net": 0.6956521739130435,
+            "blend": 0.782608695652174
+          },
+          "0.5": {
+            "package": 0.6956521739130435,
+            "rp3net": 0.7608695652173914,
+            "blend": 0.8043478260869565
+          }
+        },
+        "package_minus_rp3net_quartile_bootstrap_95": [
+          -0.08695652173913038,
+          0.34782608695652173
+        ]
+      },
+      "either_exact_passed": {
+        "n": 93,
+        "positives": 50,
+        "auc": {
+          "package": 0.814186046511628,
+          "rp3net": 0.8413953488372093,
+          "blend": 0.8753488372093023
+        },
+        "precision": {
+          "0.25": {
+            "package": 0.9130434782608695,
+            "rp3net": 0.782608695652174,
+            "blend": 0.8260869565217391
+          },
+          "0.5": {
+            "package": 0.7391304347826086,
+            "rp3net": 0.8260869565217391,
+            "blend": 0.8695652173913043
+          }
+        },
+        "package_minus_rp3net_quartile_bootstrap_95": [
+          -0.13043478260869557,
+          0.30434782608695643
+        ]
+      }
+    }
+  },
+  "caveat": "Exploratory row bootstrap, not independent cluster bootstrap; selected constructs and shared families may be correlated. The historical MMseqs clustering is reused, not rerun. Sensitivity rules are not outcome-selected replacements.",
+  "archived_exclusion_count": 4
+}

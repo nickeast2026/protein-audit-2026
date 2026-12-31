@@ -1,0 +1,39 @@
+{
+  "rows": 119212,
+  "maximum_difference_from_reconstructed_v11": 2.9801637269066816e-08,
+  "full_test_seconds": 32.34038850001525,
+  "model_bytes": 9759618,
+  "deterministic_repeats": true,
+  "peak_process_ram_bytes": 638980096,
+  "measurements": [
+    {
+      "rows": 24,
+      "feature_normalization_and_inference_seconds": [
+        0.028883999912068248,
+        0.025589799974113703
+      ]
+    },
+    {
+      "rows": 48,
+      "feature_normalization_and_inference_seconds": [
+        0.03126060008071363,
+        0.029210800072178245
+      ]
+    },
+    {
+      "rows": 96,
+      "feature_normalization_and_inference_seconds": [
+        0.027645000023767352,
+        0.024917099974118173
+      ]
+    },
+    {
+      "rows": 384,
+      "feature_normalization_and_inference_seconds": [
+        0.045414799940772355,
+        0.045143699971958995
+      ]
+    }
+  ],
+  "scope": "Precomputed native and ESM features. Includes cohort normalization and fitted-model inference, excludes upstream generation and weight loading. Peak RAM includes the full test matrices."
+}

@@ -1,0 +1,66 @@
+{
+  "hardware": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "wheel_bytes": 2411615,
+  "unpacked_wheel_bytes": 3216101,
+  "bundled_model_bytes": 2097755,
+  "cache_load_seconds": 0.1056686999509111,
+  "measurements": [
+    {
+      "rows": 24,
+      "inference_seconds": [
+        0.02027420001104474,
+        0.018179800012148917,
+        0.02149790001567453
+      ],
+      "median_seconds": 0.02027420001104474,
+      "peak_process_ram_bytes": 232382464
+    },
+    {
+      "rows": 48,
+      "inference_seconds": [
+        0.020513499970547855,
+        0.023693399969488382,
+        0.020583500037901103
+      ],
+      "median_seconds": 0.020583500037901103,
+      "peak_process_ram_bytes": 232382464
+    },
+    {
+      "rows": 96,
+      "inference_seconds": [
+        0.02151589991990477,
+        0.020778700010851026,
+        0.021287000039592385
+      ],
+      "median_seconds": 0.021287000039592385,
+      "peak_process_ram_bytes": 232382464
+    },
+    {
+      "rows": 384,
+      "inference_seconds": [
+        0.028883600025437772,
+        0.02640540001448244,
+        0.025579500012099743
+      ],
+      "median_seconds": 0.02640540001448244,
+      "peak_process_ram_bytes": 232382464
+    },
+    {
+      "rows": 1000,
+      "inference_seconds": [
+        0.04217869997955859,
+        0.055864499998278916,
+        0.05327219993341714
+      ],
+      "median_seconds": 0.05327219993341714,
+      "peak_process_ram_bytes": 232382464
+    }
+  ],
+  "scope": "Cached-feature inference. Whole-process peak includes NumPy and cached test matrix. Upstream structure generation, database searches, alignments excluded.",
+  "esm_weights": "Live ESM-2 inference was not measured.",
+  "gpu_memory_bytes": null,
+  "installed_core_directory_bytes": 4510241,
+  "python_runtime_included": false
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "file": "all.AA.train-00000-of-00001.parquet",
+    "sha256": "6c2fda932681959a22049815d9b8e43c7040dd8427cc48a2fa2d2db780ecef91",
+    "rows": 256429,
+    "columns": [
+      "Sequence",
+      "Value",
+      "Domain"
+    ],
+    "decoder": "pandas.read_parquet(engine=pyarrow)"
+  },
+  {
+    "file": "all.AA.val-00000-of-00001.parquet",
+    "sha256": "3823d9c56be955cb4116be0a2ac8956a93eeea836d0c4c1ebfa5c452e5705eb3",
+    "rows": 45208,
+    "columns": [
+      "Sequence",
+      "Value",
+      "Domain"
+    ],
+    "decoder": "pandas.read_parquet(engine=pyarrow)"
+  },
+  {
+    "file": "all.AA.test-00000-of-00001.parquet",
+    "sha256": "751f7596cb0186f78262cae1c2909c1cbad19cc597aac0a86fe2b7cb12c98ecc",
+    "rows": 108232,
+    "columns": [
+      "Sequence",
+      "Value",
+      "Domain"
+    ],
+    "decoder": "pandas.read_parquet(engine=pyarrow)"
+  }
+]
