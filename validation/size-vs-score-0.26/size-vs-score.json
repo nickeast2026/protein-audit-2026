@@ -1,0 +1,77 @@
+{
+  "assays": 38,
+  "comparison": {
+    "bytes_per_thousandth_of_mean_spearman": 81325019.43501036,
+    "gap_when_each_is_used_alone": 0.06111871224660437,
+    "largest": {
+      "bytes": 2609509765,
+      "mean_spearman": 0.4491083655888217,
+      "model": "ESM-2 650M",
+      "rank_by_mean": 45,
+      "rank_by_median": 18
+    },
+    "marginal_gain_from_adding_esm2": {
+      "fit_class_distinguishable_from_zero": false,
+      "fit_class_uplift_at_96": 0.009046052631578939,
+      "mean_spearman": 0.03208741643259427,
+      "median_spearman": 0.04635896047371135
+    },
+    "size_ratio": 7045.055696093174,
+    "smaller_model_wins_alone": true,
+    "smallest_competitive": {
+      "bytes": 370403,
+      "mean_spearman": 0.5102270778354261,
+      "model": "protein-audit ensemble (shipped)",
+      "rank_by_mean": 6,
+      "rank_by_median": 10
+    }
+  },
+  "conclusion": "ESM-2 650M is 7,045 times the size of the shipped ensemble and scores 0.0611 lower when each is used alone. Added to the ensemble it buys +0.0321 mean per-assay Spearman for 2.43 GB, and no distinguishable gain in the number of hits on a 96-well plate.",
+  "excluded_from_every_row": "the feature pipeline - MSA profiles, structure and sequence features - which the rule and the ensemble both need and which ESM-2's weights sit on top of. The ratios understate the shared base and are correct about the marginal cost",
+  "question": "the head-to-head ranks scorers and says nothing about what they cost to hold. This puts the measured size beside the measured score",
+  "rows": [
+    {
+      "bytes": 3090,
+      "mean_spearman": 0.2351,
+      "median_spearman": null,
+      "model": "BLOSUM62 substitution matrix",
+      "note": "the floor; a 20x20 table of small integers"
+    },
+    {
+      "bytes": 362,
+      "mean_spearman": 0.4653784193271675,
+      "median_spearman": 0.48263422546239093,
+      "model": "stdlib rule (6 named components)",
+      "note": "no fitted weights at all; the rule is its component list"
+    },
+    {
+      "bytes": 370403,
+      "mean_spearman": 0.5102270778354261,
+      "median_spearman": 0.5291663714434358,
+      "model": "protein-audit ensemble (shipped)",
+      "note": "gzipped JSON, ships inside a 2.4 MB wheel",
+      "rank_by_mean": 6,
+      "rank_by_median": 10
+    },
+    {
+      "bytes": 2609509765,
+      "mean_spearman": 0.4491083655888217,
+      "median_spearman": 0.5046103349163855,
+      "model": "ESM-2 650M alone",
+      "note": "safetensors weights; an external asset, never package data",
+      "rank_by_mean": 45,
+      "rank_by_median": 18
+    },
+    {
+      "bytes": 2609880168,
+      "mean_spearman": 0.5423144942680204,
+      "median_spearman": 0.5755253319171472,
+      "model": "protein-audit ensemble + ESM-2",
+      "note": "both artifacts held at once",
+      "rank_by_mean": 1,
+      "rank_by_median": 1
+    }
+  ],
+  "schema_version": "protein-audit-size-vs-score/1.0",
+  "sizes_measured_on_disk": true
+}

@@ -1,0 +1,113 @@
+{
+  "blend_beats_rp3net": false,
+  "conclusion": "on the 93 clean constructs RP3Net reaches 0.8150 against this package's 0.8050, a difference of +0.0099 (95% [-0.0972, +0.1129]). The gap is not distinguishable from zero, so describing it as a deficit was premature: 93 constructs cannot separate these two methods.",
+  "gap_is_real": false,
+  "label_convention": {
+    "model_file_records": 47,
+    "note": "this project's own convention; the shipped model file records 47 and no obvious rule reproduces it, so absolute AUCs here are not comparable to that field. Paired comparisons are unaffected",
+    "positives_of_97": 46,
+    "rule": "passed both experiments"
+  },
+  "question": "two records report RP3Net ahead of this package's production rank on the prospective constructs and leave it there. This asks whether the gap is distinguishable, whether combining beats either, and where any advantage sits",
+  "results": {
+    "all_97": {
+      "agreement_of_the_two_scores": 0.5514758819324255,
+      "auc": {
+        "equal_weight_rank_blend": 0.8642369991474851,
+        "package_production_rank": 0.8126598465473146,
+        "rp3net": 0.829070758738278
+      },
+      "blend_minus_package": {
+        "difference": 0.051577152600170484,
+        "distinguishable_from_zero": false,
+        "draws": 4000,
+        "interval_95": [
+          -0.00871598639455784,
+          0.11531914893617023
+        ]
+      },
+      "blend_minus_rp3net": {
+        "difference": 0.03516624040920713,
+        "distinguishable_from_zero": false,
+        "draws": 4000,
+        "interval_95": [
+          -0.013203463203463217,
+          0.08738277919863602
+        ]
+      },
+      "constructs": 97,
+      "positives": 46,
+      "precision_at_top": {
+        "25pct": {
+          "blend": 0.7916666666666666,
+          "package": 0.875,
+          "rp3net": 0.7083333333333334
+        },
+        "50pct": {
+          "blend": 0.8125,
+          "package": 0.6875,
+          "rp3net": 0.7291666666666666
+        }
+      },
+      "rp3net_minus_package": {
+        "difference": 0.016410912190963356,
+        "distinguishable_from_zero": false,
+        "draws": 4000,
+        "interval_95": [
+          -0.08418367346938782,
+          0.12032312925170074
+        ]
+      }
+    },
+    "clean_93": {
+      "agreement_of_the_two_scores": 0.5254637487120973,
+      "auc": {
+        "equal_weight_rank_blend": 0.8533765032377428,
+        "package_production_rank": 0.8050416281221091,
+        "rp3net": 0.8149861239592969
+      },
+      "blend_minus_package": {
+        "difference": 0.048334875115633724,
+        "distinguishable_from_zero": false,
+        "draws": 4000,
+        "interval_95": [
+          -0.015726179463459777,
+          0.1119333950046254
+        ]
+      },
+      "blend_minus_rp3net": {
+        "difference": 0.03839037927844591,
+        "distinguishable_from_zero": false,
+        "draws": 4000,
+        "interval_95": [
+          -0.013397129186602963,
+          0.09398148148148155
+        ]
+      },
+      "constructs": 93,
+      "positives": 46,
+      "precision_at_top": {
+        "25pct": {
+          "blend": 0.782608695652174,
+          "package": 0.8695652173913043,
+          "rp3net": 0.6956521739130435
+        },
+        "50pct": {
+          "blend": 0.8043478260869565,
+          "package": 0.6956521739130435,
+          "rp3net": 0.7608695652173914
+        }
+      },
+      "rp3net_minus_package": {
+        "difference": 0.009944495837187817,
+        "distinguishable_from_zero": false,
+        "draws": 4000,
+        "interval_95": [
+          -0.09722222222222221,
+          0.11291866028708142
+        ]
+      }
+    }
+  },
+  "schema_version": "protein-audit-rp3net-gap/1.0"
+}

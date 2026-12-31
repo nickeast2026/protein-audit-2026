@@ -1,0 +1,445 @@
+{
+  "assays_with_a_full_plate": 38,
+  "held_assays": 38,
+  "held_set_disclosure": "these 38 assays have now been evaluated four times: the fixed blend, the developed rule's defective run (discarded), the developed rule, and the stdlib rule introduced here. This is not a search for the best of the four; the stdlib rule answers a separate question and its number is reported whatever it says",
+  "held_variants": 119212,
+  "mean_fit_class_uplift_at_96": {
+    "rule + ESM-2": 0.29590844168042846,
+    "rule stdlib": 0.2610948451892004,
+    "supervised + ESM-2": 0.336478617119025,
+    "supervised stdlib (released)": 0.327432564487446
+  },
+  "mean_measured_uplift_at_96": {
+    "rule + ESM-2": 0.5789828927893388,
+    "rule stdlib": 0.5256347697424261,
+    "supervised + ESM-2": 0.6735371712007021,
+    "supervised stdlib (released)": 0.629752842807456
+  },
+  "mean_spearman": {
+    "rule + ESM-2": 0.49783756081736685,
+    "rule stdlib": 0.4653784193271675,
+    "supervised + ESM-2": 0.5423144942680204,
+    "supervised stdlib (released)": 0.5102270778354261
+  },
+  "median_spearman": {
+    "rule + ESM-2": 0.523832972790582,
+    "rule stdlib": 0.48263422546239093,
+    "supervised + ESM-2": 0.5755253319171472,
+    "supervised stdlib (released)": 0.5291663714434358
+  },
+  "paired_against_released": {
+    "rule + ESM-2": {
+      "fit_class_uplift_at_96": {
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          -0.05263157894736842,
+          -0.010416666666666668
+        ],
+        "mean_difference": -0.03152412280701755,
+        "of": 38,
+        "wins": 10
+      },
+      "measured_uplift_at_96": {
+        "distinguishable_from_zero": false,
+        "interval_95": [
+          -0.12641179228299543,
+          0.005817383527755737
+        ],
+        "mean_difference": -0.0507699500181173,
+        "of": 38,
+        "wins": 16
+      },
+      "spearman": {
+        "distinguishable_from_zero": false,
+        "interval_95": [
+          -0.029155185171884125,
+          0.003484889474750336
+        ],
+        "mean_difference": -0.012389517018059217,
+        "of": 38,
+        "wins": 17
+      }
+    },
+    "rule stdlib": {
+      "fit_class_uplift_at_96": {
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          -0.09183114035087721,
+          -0.040844298245614065
+        ],
+        "mean_difference": -0.06633771929824563,
+        "of": 38,
+        "wins": 4
+      },
+      "measured_uplift_at_96": {
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          -0.17853873889697225,
+          -0.04343011602759361
+        ],
+        "mean_difference": -0.10411807306502995,
+        "of": 38,
+        "wins": 6
+      },
+      "spearman": {
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          -0.060505127778124244,
+          -0.030015299460966344
+        ],
+        "mean_difference": -0.04484865850825855,
+        "of": 38,
+        "wins": 6
+      }
+    },
+    "supervised + ESM-2": {
+      "fit_class_uplift_at_96": {
+        "distinguishable_from_zero": false,
+        "interval_95": [
+          -0.007949561403508788,
+          0.024945175438596482
+        ],
+        "mean_difference": 0.009046052631578939,
+        "of": 38,
+        "wins": 22
+      },
+      "measured_uplift_at_96": {
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          0.01042852374283891,
+          0.0797373240715579
+        ],
+        "mean_difference": 0.043784328393245996,
+        "of": 38,
+        "wins": 20
+      },
+      "spearman": {
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          0.017190115399772665,
+          0.04891085501444201
+        ],
+        "mean_difference": 0.032087416432594267,
+        "of": 38,
+        "wins": 28
+      }
+    }
+  },
+  "per_assay_spearman": {
+    "rule + ESM-2": {
+      "A0A2Z5U3Z0_9INFA_Doud_2016": 0.6100032481289509,
+      "A0A2Z5U3Z0_9INFA_Wu_2014": 0.4954120888426138,
+      "ADRB2_HUMAN_Jones_2020": 0.5247055192280115,
+      "ANCSZ_Hobbs_2022": 0.5321305014822642,
+      "C6KNH7_9INFA_Lee_2018": 0.5834128856770462,
+      "CALM1_HUMAN_Weile_2017": 0.1806989384144129,
+      "CBPA2_HUMAN_Tsuboyama_2023_1O6X": 0.7910150733417493,
+      "CBS_HUMAN_Sun_2020": 0.3360370119224577,
+      "CCR5_HUMAN_Gill_2023": 0.3472411340445736,
+      "CD19_HUMAN_Klesmith_2019_FMC_singles": 0.14957131149446354,
+      "CP2C9_HUMAN_Amorosi_2021_abundance": 0.6133085981891447,
+      "CP2C9_HUMAN_Amorosi_2021_activity": 0.6434178035726611,
+      "DLG4_HUMAN_Faure_2021": 0.6023063951459573,
+      "DLG4_RAT_McLaughlin_2012": 0.5251175564052091,
+      "GCN4_YEAST_Staller_2018": 0.09121261082676482,
+      "GLPA_HUMAN_Elazar_2016": 0.3883338480979241,
+      "GRB2_HUMAN_Faure_2021": 0.5748842984259094,
+      "HEM3_HUMAN_Loggerenberg_2023": 0.43467480191274704,
+      "HMDH_HUMAN_Jiang_2019": 0.48470688905736703,
+      "IF1_ECOLI_Kelsic_2016": 0.4094141494441891,
+      "KKA2_KLEPN_Melnikov_2014": 0.6063783781659364,
+      "MK01_HUMAN_Brenan_2016": 0.2085900393723698,
+      "MTH3_HAEAE_RockahShmuel_2015": 0.5229604263531527,
+      "MTHR_HUMAN_Weile_2021": 0.3357469309920837,
+      "NRAM_I33A0_Jiang_2016": 0.5023498235141569,
+      "NUSG_MYCTU_Tsuboyama_2023_2MI6": 0.6923638305136955,
+      "OTU7A_HUMAN_Tsuboyama_2023_2L2D": 0.5324504723457777,
+      "POLG_DEN26_Suphatrakul_2023": 0.5160711549809295,
+      "PRKN_HUMAN_Clausen_2023": 0.7047467080768778,
+      "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR": 0.3259646137529222,
+      "Q53Z42_HUMAN_McShan_2019_expression": 0.589492031286685,
+      "Q837P4_ENTFA_Meier_2023": 0.3694320464808218,
+      "RAF1_HUMAN_Zinkus-Boltz_2019": 0.4284541671522066,
+      "RD23A_HUMAN_Tsuboyama_2023_1IFY": 0.7427093460557007,
+      "SPA_STAAU_Tsuboyama_2023_1LP1": 0.6698080589225532,
+      "SR43C_ARATH_Tsuboyama_2023_2N88": 0.8090550735526455,
+      "UBE4B_MOUSE_Starita_2013": 0.3717202580688417,
+      "VILI_CHICK_Tsuboyama_2023_1YU5": 0.6719292878181669
+    },
+    "rule stdlib": {
+      "A0A2Z5U3Z0_9INFA_Doud_2016": 0.5825658078226075,
+      "A0A2Z5U3Z0_9INFA_Wu_2014": 0.4817761074029824,
+      "ADRB2_HUMAN_Jones_2020": 0.5034723173805451,
+      "ANCSZ_Hobbs_2022": 0.5087304316497697,
+      "C6KNH7_9INFA_Lee_2018": 0.5351121883012372,
+      "CALM1_HUMAN_Weile_2017": 0.16172402917384965,
+      "CBPA2_HUMAN_Tsuboyama_2023_1O6X": 0.7615318701945939,
+      "CBS_HUMAN_Sun_2020": 0.3305753662526222,
+      "CCR5_HUMAN_Gill_2023": 0.3314386327051768,
+      "CD19_HUMAN_Klesmith_2019_FMC_singles": 0.18082938403668072,
+      "CP2C9_HUMAN_Amorosi_2021_abundance": 0.5350150117238379,
+      "CP2C9_HUMAN_Amorosi_2021_activity": 0.5727229799249354,
+      "DLG4_HUMAN_Faure_2021": 0.6078627964074892,
+      "DLG4_RAT_McLaughlin_2012": 0.5219318535372951,
+      "GCN4_YEAST_Staller_2018": 0.08514923948769383,
+      "GLPA_HUMAN_Elazar_2016": 0.2732757574185025,
+      "GRB2_HUMAN_Faure_2021": 0.432162945318005,
+      "HEM3_HUMAN_Loggerenberg_2023": 0.4297635466154024,
+      "HMDH_HUMAN_Jiang_2019": 0.4710739417808318,
+      "IF1_ECOLI_Kelsic_2016": 0.2723209966649978,
+      "KKA2_KLEPN_Melnikov_2014": 0.4593943855185725,
+      "MK01_HUMAN_Brenan_2016": 0.2296160845978414,
+      "MTH3_HAEAE_RockahShmuel_2015": 0.4834923435217995,
+      "MTHR_HUMAN_Weile_2021": 0.31034987103830336,
+      "NRAM_I33A0_Jiang_2016": 0.5915291711134185,
+      "NUSG_MYCTU_Tsuboyama_2023_2MI6": 0.6683160724704446,
+      "OTU7A_HUMAN_Tsuboyama_2023_2L2D": 0.44899164430774974,
+      "POLG_DEN26_Suphatrakul_2023": 0.5820089722663182,
+      "PRKN_HUMAN_Clausen_2023": 0.6838484468623188,
+      "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR": 0.32828240468175557,
+      "Q53Z42_HUMAN_McShan_2019_expression": 0.551046476890044,
+      "Q837P4_ENTFA_Meier_2023": 0.31865589717025633,
+      "RAF1_HUMAN_Zinkus-Boltz_2019": 0.39282234211246786,
+      "RD23A_HUMAN_Tsuboyama_2023_1IFY": 0.7049915344550162,
+      "SPA_STAAU_Tsuboyama_2023_1LP1": 0.6132040686975287,
+      "SR43C_ARATH_Tsuboyama_2023_2N88": 0.7994648696190173,
+      "UBE4B_MOUSE_Starita_2013": 0.36616573462868984,
+      "VILI_CHICK_Tsuboyama_2023_1YU5": 0.5731644106817675
+    },
+    "supervised + ESM-2": {
+      "A0A2Z5U3Z0_9INFA_Doud_2016": 0.6295287486353672,
+      "A0A2Z5U3Z0_9INFA_Wu_2014": 0.5170812636029984,
+      "ADRB2_HUMAN_Jones_2020": 0.5458233745151344,
+      "ANCSZ_Hobbs_2022": 0.5657342130264303,
+      "C6KNH7_9INFA_Lee_2018": 0.5893786092834344,
+      "CALM1_HUMAN_Weile_2017": 0.19422883473916802,
+      "CBPA2_HUMAN_Tsuboyama_2023_1O6X": 0.8248446780251659,
+      "CBS_HUMAN_Sun_2020": 0.37061753581992474,
+      "CCR5_HUMAN_Gill_2023": 0.37808290910368947,
+      "CD19_HUMAN_Klesmith_2019_FMC_singles": 0.2178105197253713,
+      "CP2C9_HUMAN_Amorosi_2021_abundance": 0.667114177916567,
+      "CP2C9_HUMAN_Amorosi_2021_activity": 0.6634833227309508,
+      "DLG4_HUMAN_Faure_2021": 0.6882497171019537,
+      "DLG4_RAT_McLaughlin_2012": 0.5002801278274112,
+      "GCN4_YEAST_Staller_2018": 0.15328716185738972,
+      "GLPA_HUMAN_Elazar_2016": 0.3615900578544093,
+      "GRB2_HUMAN_Faure_2021": 0.6104391190125824,
+      "HEM3_HUMAN_Loggerenberg_2023": 0.4524426581773371,
+      "HMDH_HUMAN_Jiang_2019": 0.5050970739003332,
+      "IF1_ECOLI_Kelsic_2016": 0.5087882188605392,
+      "KKA2_KLEPN_Melnikov_2014": 0.6720332733379831,
+      "MK01_HUMAN_Brenan_2016": 0.20784358424767285,
+      "MTH3_HAEAE_RockahShmuel_2015": 0.5918411128897193,
+      "MTHR_HUMAN_Weile_2021": 0.34705917897085753,
+      "NRAM_I33A0_Jiang_2016": 0.6007485689423243,
+      "NUSG_MYCTU_Tsuboyama_2023_2MI6": 0.774843817553122,
+      "OTU7A_HUMAN_Tsuboyama_2023_2L2D": 0.585316450807864,
+      "POLG_DEN26_Suphatrakul_2023": 0.6392545723929465,
+      "PRKN_HUMAN_Clausen_2023": 0.7553576871049504,
+      "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR": 0.289113446633495,
+      "Q53Z42_HUMAN_McShan_2019_expression": 0.5954336149439512,
+      "Q837P4_ENTFA_Meier_2023": 0.5257572976538875,
+      "RAF1_HUMAN_Zinkus-Boltz_2019": 0.46008091318906424,
+      "RD23A_HUMAN_Tsuboyama_2023_1IFY": 0.7514298215774485,
+      "SPA_STAAU_Tsuboyama_2023_1LP1": 0.7753252909770642,
+      "SR43C_ARATH_Tsuboyama_2023_2N88": 0.8517539269150692,
+      "UBE4B_MOUSE_Starita_2013": 0.4422498990330401,
+      "VILI_CHICK_Tsuboyama_2023_1YU5": 0.7986060032981553
+    },
+    "supervised stdlib (released)": {
+      "A0A2Z5U3Z0_9INFA_Doud_2016": 0.6147742922674829,
+      "A0A2Z5U3Z0_9INFA_Wu_2014": 0.518909209396605,
+      "ADRB2_HUMAN_Jones_2020": 0.5394235334902665,
+      "ANCSZ_Hobbs_2022": 0.5440188877681864,
+      "C6KNH7_9INFA_Lee_2018": 0.5724962680896891,
+      "CALM1_HUMAN_Weile_2017": 0.1926859293356784,
+      "CBPA2_HUMAN_Tsuboyama_2023_1O6X": 0.8256285474858893,
+      "CBS_HUMAN_Sun_2020": 0.35485939568075847,
+      "CCR5_HUMAN_Gill_2023": 0.33956670278967327,
+      "CD19_HUMAN_Klesmith_2019_FMC_singles": 0.22104388046209347,
+      "CP2C9_HUMAN_Amorosi_2021_abundance": 0.5943566915693562,
+      "CP2C9_HUMAN_Amorosi_2021_activity": 0.6444879075338363,
+      "DLG4_HUMAN_Faure_2021": 0.6341148509674974,
+      "DLG4_RAT_McLaughlin_2012": 0.5147901072935586,
+      "GCN4_YEAST_Staller_2018": 0.14661434176046764,
+      "GLPA_HUMAN_Elazar_2016": 0.4089933209877846,
+      "GRB2_HUMAN_Faure_2021": 0.507460781986954,
+      "HEM3_HUMAN_Loggerenberg_2023": 0.4676606073356953,
+      "HMDH_HUMAN_Jiang_2019": 0.4877197230268278,
+      "IF1_ECOLI_Kelsic_2016": 0.2820083531321732,
+      "KKA2_KLEPN_Melnikov_2014": 0.5919237697960195,
+      "MK01_HUMAN_Brenan_2016": 0.1958614983859673,
+      "MTH3_HAEAE_RockahShmuel_2015": 0.6029942879172594,
+      "MTHR_HUMAN_Weile_2021": 0.3190719918587519,
+      "NRAM_I33A0_Jiang_2016": 0.6418902871868966,
+      "NUSG_MYCTU_Tsuboyama_2023_2MI6": 0.6526566330725988,
+      "OTU7A_HUMAN_Tsuboyama_2023_2L2D": 0.5072179128325718,
+      "POLG_DEN26_Suphatrakul_2023": 0.6601907032068652,
+      "PRKN_HUMAN_Clausen_2023": 0.7025974369745045,
+      "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR": 0.2928561153256086,
+      "Q53Z42_HUMAN_McShan_2019_expression": 0.5477975252420517,
+      "Q837P4_ENTFA_Meier_2023": 0.43324553234247737,
+      "RAF1_HUMAN_Zinkus-Boltz_2019": 0.4211195126055656,
+      "RD23A_HUMAN_Tsuboyama_2023_1IFY": 0.7172493115622877,
+      "SPA_STAAU_Tsuboyama_2023_1LP1": 0.7586490339282616,
+      "SR43C_ARATH_Tsuboyama_2023_2N88": 0.7926488778346024,
+      "UBE4B_MOUSE_Starita_2013": 0.41069809313042643,
+      "VILI_CHICK_Tsuboyama_2023_1YU5": 0.7283471021830006
+    }
+  },
+  "published_rule_check": {
+    "absolute_difference": 0.0,
+    "note": "zero_shot_developed_0_25 tie-averaged the blend but ranked the measured values with a plain argsort. 16% of held rows carry a tied measured value, so the tie-aware figure is 0.0005 higher. The difference is immaterial and the recorded number is not restated; every figure in this file uses the tie-aware form",
+    "recorded": 0.49728703519777195,
+    "reproduced_under_the_published_convention": 0.49728703519777195,
+    "tie_aware_on_the_measured_side": 0.49783756081736685
+  },
+  "question": "supervision buys +0.0129 over a rule that needs ESM-2. This asks what a rule reaches with no ESM-2 at all, whether the difference survives a paired bootstrap, and whether it holds on the plate metric rather than on Spearman",
+  "rules": {
+    "stdlib": {
+      "columns": [
+        10,
+        182,
+        200,
+        202,
+        11,
+        195
+      ],
+      "components": [
+        {
+          "inverted": false,
+          "name": "msa:sum_log_odds_alt_vs_wt"
+        },
+        {
+          "inverted": true,
+          "name": "structure:max_neighbor_count_10a"
+        },
+        {
+          "inverted": true,
+          "name": "structure:proline_introduced_fraction"
+        },
+        {
+          "inverted": false,
+          "name": "structure:cysteine_net_change"
+        },
+        {
+          "inverted": false,
+          "name": "msa:minimum_log_odds_alt_vs_wt"
+        },
+        {
+          "inverted": false,
+          "name": "structure:mean_hydrophobicity_delta"
+        }
+      ],
+      "confirm_spearman": 0.47663073314488424,
+      "search_spearman": 0.4762434650286406,
+      "selection_history": [
+        {
+          "component": "msa:sum_log_odds_alt_vs_wt",
+          "search_spearman": 0.40618749611175525
+        },
+        {
+          "component": "structure:max_neighbor_count_10a",
+          "search_spearman": 0.44386933859222466
+        },
+        {
+          "component": "structure:proline_introduced_fraction",
+          "search_spearman": 0.45641027185131056
+        },
+        {
+          "component": "structure:cysteine_net_change",
+          "search_spearman": 0.4613214016928153
+        },
+        {
+          "component": "msa:minimum_log_odds_alt_vs_wt",
+          "search_spearman": 0.4657547201944929
+        },
+        {
+          "component": "structure:mean_hydrophobicity_delta",
+          "search_spearman": 0.4762434650286406
+        }
+      ],
+      "signs": [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "with_esm2": {
+      "columns": [
+        0,
+        11,
+        182,
+        202,
+        200,
+        195
+      ],
+      "components": [
+        {
+          "inverted": false,
+          "name": "esm2:score"
+        },
+        {
+          "inverted": false,
+          "name": "msa:minimum_log_odds_alt_vs_wt"
+        },
+        {
+          "inverted": true,
+          "name": "structure:max_neighbor_count_10a"
+        },
+        {
+          "inverted": false,
+          "name": "structure:cysteine_net_change"
+        },
+        {
+          "inverted": true,
+          "name": "structure:proline_introduced_fraction"
+        },
+        {
+          "inverted": false,
+          "name": "structure:mean_hydrophobicity_delta"
+        }
+      ],
+      "confirm_spearman": 0.5434817626593246,
+      "search_spearman": 0.5143898761074409,
+      "selection_history": [
+        {
+          "component": "esm2:score",
+          "search_spearman": 0.43207162084348605
+        },
+        {
+          "component": "msa:minimum_log_odds_alt_vs_wt",
+          "search_spearman": 0.462447570957217
+        },
+        {
+          "component": "structure:max_neighbor_count_10a",
+          "search_spearman": 0.4930669187157655
+        },
+        {
+          "component": "structure:cysteine_net_change",
+          "search_spearman": 0.5020548170643974
+        },
+        {
+          "component": "structure:proline_introduced_fraction",
+          "search_spearman": 0.5100044259132299
+        },
+        {
+          "component": "structure:mean_hydrophobicity_delta",
+          "search_spearman": 0.5143898761074409
+        }
+      ],
+      "signs": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        -1.0,
+        1.0
+      ]
+    }
+  },
+  "schema_version": "protein-audit-supervised-vs-rule/1.0"
+}

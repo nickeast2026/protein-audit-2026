@@ -1,0 +1,1758 @@
+{
+  "assignment_sha256": "6e972e31ed11607a3fb18c95479f445cede8c76bb42614f36cde4c2f437bf20b",
+  "assignments": [
+    {
+      "assay": "A0A140D2T1_ZIKV_Sourisseau_2019",
+      "component": "A0A140D2T1_ZIKV_Sourisseau_2019",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 3423,
+      "uniprot_id": "A0A140D2T1_ZIKV"
+    },
+    {
+      "assay": "A0A192B1T2_9HIV1_Haddox_2018",
+      "component": "A0A192B1T2_9HIV1_Haddox_2018",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 852,
+      "uniprot_id": "A0A192B1T2_9HIV1"
+    },
+    {
+      "assay": "A0A1I9GEU1_NEIME_Kennouche_2019",
+      "component": "A0A1I9GEU1_NEIME_Kennouche_2019",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 161,
+      "uniprot_id": "A0A1I9GEU1_NEIME"
+    },
+    {
+      "assay": "A0A247D711_LISMN_Stadelmann_2021",
+      "component": "A0A247D711_LISMN_Stadelmann_2021",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 87,
+      "uniprot_id": "A0A247D711_LISMN"
+    },
+    {
+      "assay": "A0A2Z5U3Z0_9INFA_Doud_2016",
+      "component": "A0A2Z5U3Z0_9INFA_Doud_2016",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 565,
+      "uniprot_id": "A0A2Z5U3Z0_9INFA"
+    },
+    {
+      "assay": "A0A2Z5U3Z0_9INFA_Wu_2014",
+      "component": "A0A2Z5U3Z0_9INFA_Doud_2016",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 565,
+      "uniprot_id": "A0A2Z5U3Z0_9INFA"
+    },
+    {
+      "assay": "A4D664_9INFA_Soh_2019",
+      "component": "A4D664_9INFA_Soh_2019",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 759,
+      "uniprot_id": "A4D664_9INFA"
+    },
+    {
+      "assay": "A4GRB6_PSEAI_Chen_2020",
+      "component": "A4GRB6_PSEAI_Chen_2020",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 266,
+      "uniprot_id": "A4GRB6_PSEAI"
+    },
+    {
+      "assay": "A4_HUMAN_Seuma_2022",
+      "component": "A4_HUMAN_Seuma_2022",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 770,
+      "uniprot_id": "A4_HUMAN"
+    },
+    {
+      "assay": "AACC1_PSEAI_Dandage_2018",
+      "component": "AACC1_PSEAI_Dandage_2018",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 177,
+      "uniprot_id": "AACC1_PSEAI"
+    },
+    {
+      "assay": "ACE2_HUMAN_Chan_2020",
+      "component": "ACE2_HUMAN_Chan_2020",
+      "endpoint": "binding",
+      "split": "train",
+      "target_length": 805,
+      "uniprot_id": "ACE2_HUMAN"
+    },
+    {
+      "assay": "ADRB2_HUMAN_Jones_2020",
+      "component": "ADRB2_HUMAN_Jones_2020",
+      "endpoint": "activity",
+      "split": "test",
+      "target_length": 413,
+      "uniprot_id": "ADRB2_HUMAN"
+    },
+    {
+      "assay": "AICDA_HUMAN_Gajula_2014_3cycles",
+      "component": "AICDA_HUMAN_Gajula_2014_3cycles",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 198,
+      "uniprot_id": "AICDA_HUMAN"
+    },
+    {
+      "assay": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+      "component": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 47,
+      "uniprot_id": "AMFR_HUMAN"
+    },
+    {
+      "assay": "AMIE_PSEAE_Wrenbeck_2017",
+      "component": "AMIE_PSEAE_Wrenbeck_2017",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 346,
+      "uniprot_id": "AMIE_PSEAE"
+    },
+    {
+      "assay": "ANCSZ_Hobbs_2022",
+      "component": "ANCSZ_Hobbs_2022",
+      "endpoint": "activity",
+      "split": "test",
+      "target_length": 627,
+      "uniprot_id": "ANCSZ"
+    },
+    {
+      "assay": "ARGR_ECOLI_Tsuboyama_2023_1AOY",
+      "component": "ARGR_ECOLI_Tsuboyama_2023_1AOY",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 69,
+      "uniprot_id": "ARGR_ECOLI"
+    },
+    {
+      "assay": "B2L11_HUMAN_Dutta_2010_binding-Mcl-1",
+      "component": "B2L11_HUMAN_Dutta_2010_binding-Mcl-1",
+      "endpoint": "binding",
+      "split": "train",
+      "target_length": 198,
+      "uniprot_id": "B2L11_HUMAN"
+    },
+    {
+      "assay": "BBC1_YEAST_Tsuboyama_2023_1TG0",
+      "component": "BBC1_YEAST_Tsuboyama_2023_1TG0",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 64,
+      "uniprot_id": "BBC1_YEAST"
+    },
+    {
+      "assay": "BCHB_CHLTE_Tsuboyama_2023_2KRU",
+      "component": "BCHB_CHLTE_Tsuboyama_2023_2KRU",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 52,
+      "uniprot_id": "BCHB_CHLTE"
+    },
+    {
+      "assay": "BLAT_ECOLX_Deng_2012",
+      "component": "BLAT_ECOLX_Deng_2012",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 286,
+      "uniprot_id": "BLAT_ECOLX"
+    },
+    {
+      "assay": "BLAT_ECOLX_Firnberg_2014",
+      "component": "BLAT_ECOLX_Deng_2012",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 286,
+      "uniprot_id": "BLAT_ECOLX"
+    },
+    {
+      "assay": "BLAT_ECOLX_Jacquier_2013",
+      "component": "BLAT_ECOLX_Deng_2012",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 286,
+      "uniprot_id": "BLAT_ECOLX"
+    },
+    {
+      "assay": "BLAT_ECOLX_Stiffler_2015",
+      "component": "BLAT_ECOLX_Deng_2012",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 286,
+      "uniprot_id": "BLAT_ECOLX"
+    },
+    {
+      "assay": "BRCA1_HUMAN_Findlay_2018",
+      "component": "BRCA1_HUMAN_Findlay_2018",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 1863,
+      "uniprot_id": "BRCA1_HUMAN"
+    },
+    {
+      "assay": "BRCA2_HUMAN_Erwood_2022_HEK293T",
+      "component": "BRCA2_HUMAN_Erwood_2022_HEK293T",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 3418,
+      "uniprot_id": "BRCA2_HUMAN"
+    },
+    {
+      "assay": "C6KNH7_9INFA_Lee_2018",
+      "component": "C6KNH7_9INFA_Lee_2018",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 566,
+      "uniprot_id": "C6KNH7_9INFA"
+    },
+    {
+      "assay": "CALM1_HUMAN_Weile_2017",
+      "component": "CALM1_HUMAN_Weile_2017",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 149,
+      "uniprot_id": "CALM1_HUMAN"
+    },
+    {
+      "assay": "CAPSD_AAV2S_Sinai_2021",
+      "component": "CAPSD_AAV2S_Sinai_2021",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 735,
+      "uniprot_id": "CAPSD_AAV2S"
+    },
+    {
+      "assay": "CAR11_HUMAN_Meitlis_2020_gof",
+      "component": "CAR11_HUMAN_Meitlis_2020_gof",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 1154,
+      "uniprot_id": "CAR11_HUMAN"
+    },
+    {
+      "assay": "CAR11_HUMAN_Meitlis_2020_lof",
+      "component": "CAR11_HUMAN_Meitlis_2020_gof",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 1154,
+      "uniprot_id": "CAR11_HUMAN"
+    },
+    {
+      "assay": "CAS9_STRP1_Spencer_2017_positive",
+      "component": "CAS9_STRP1_Spencer_2017_positive",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 1368,
+      "uniprot_id": "CAS9_STRP1"
+    },
+    {
+      "assay": "CASP3_HUMAN_Roychowdhury_2020",
+      "component": "CASP3_HUMAN_Roychowdhury_2020",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 258,
+      "uniprot_id": "CASP3_HUMAN"
+    },
+    {
+      "assay": "CASP7_HUMAN_Roychowdhury_2020",
+      "component": "CASP7_HUMAN_Roychowdhury_2020",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 281,
+      "uniprot_id": "CASP7_HUMAN"
+    },
+    {
+      "assay": "CATR_CHLRE_Tsuboyama_2023_2AMI",
+      "component": "CATR_CHLRE_Tsuboyama_2023_2AMI",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 72,
+      "uniprot_id": "CATR_CHLRE"
+    },
+    {
+      "assay": "CBPA2_HUMAN_Tsuboyama_2023_1O6X",
+      "component": "CBPA2_HUMAN_Tsuboyama_2023_1O6X",
+      "endpoint": "stability",
+      "split": "test",
+      "target_length": 72,
+      "uniprot_id": "CBPA2_HUMAN"
+    },
+    {
+      "assay": "CBS_HUMAN_Sun_2020",
+      "component": "CBS_HUMAN_Sun_2020",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 551,
+      "uniprot_id": "CBS_HUMAN"
+    },
+    {
+      "assay": "CBX4_HUMAN_Tsuboyama_2023_2K28",
+      "component": "CBX4_HUMAN_Tsuboyama_2023_2K28",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 50,
+      "uniprot_id": "CBX4_HUMAN"
+    },
+    {
+      "assay": "CCDB_ECOLI_Adkar_2012",
+      "component": "CCDB_ECOLI_Adkar_2012",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 101,
+      "uniprot_id": "CCDB_ECOLI"
+    },
+    {
+      "assay": "CCDB_ECOLI_Tripathi_2016",
+      "component": "CCDB_ECOLI_Adkar_2012",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 101,
+      "uniprot_id": "CCDB_ECOLI"
+    },
+    {
+      "assay": "CCR5_HUMAN_Gill_2023",
+      "component": "CCR5_HUMAN_Gill_2023",
+      "endpoint": "binding",
+      "split": "test",
+      "target_length": 352,
+      "uniprot_id": "CCR5_HUMAN"
+    },
+    {
+      "assay": "CD19_HUMAN_Klesmith_2019_FMC_singles",
+      "component": "CD19_HUMAN_Klesmith_2019_FMC_singles",
+      "endpoint": "binding",
+      "split": "test",
+      "target_length": 556,
+      "uniprot_id": "CD19_HUMAN"
+    },
+    {
+      "assay": "CP2C9_HUMAN_Amorosi_2021_abundance",
+      "component": "CP2C9_HUMAN_Amorosi_2021_abundance",
+      "endpoint": "expression",
+      "split": "test",
+      "target_length": 490,
+      "uniprot_id": "CP2C9_HUMAN"
+    },
+    {
+      "assay": "CP2C9_HUMAN_Amorosi_2021_activity",
+      "component": "CP2C9_HUMAN_Amorosi_2021_abundance",
+      "endpoint": "binding",
+      "split": "test",
+      "target_length": 490,
+      "uniprot_id": "CP2C9_HUMAN"
+    },
+    {
+      "assay": "CSN4_MOUSE_Tsuboyama_2023_1UFM",
+      "component": "CSN4_MOUSE_Tsuboyama_2023_1UFM",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 72,
+      "uniprot_id": "CSN4_MOUSE"
+    },
+    {
+      "assay": "CUE1_YEAST_Tsuboyama_2023_2MYX",
+      "component": "CUE1_YEAST_Tsuboyama_2023_2MYX",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 52,
+      "uniprot_id": "CUE1_YEAST"
+    },
+    {
+      "assay": "D7PM05_CLYGR_Somermeyer_2022",
+      "component": "D7PM05_CLYGR_Somermeyer_2022",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 235,
+      "uniprot_id": "D7PM05_CLYGR"
+    },
+    {
+      "assay": "DLG4_HUMAN_Faure_2021",
+      "component": "DLG4_HUMAN_Faure_2021",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 724,
+      "uniprot_id": "DLG4_HUMAN"
+    },
+    {
+      "assay": "DLG4_RAT_McLaughlin_2012",
+      "component": "DLG4_HUMAN_Faure_2021",
+      "endpoint": "binding",
+      "split": "test",
+      "target_length": 724,
+      "uniprot_id": "DLG4_RAT"
+    },
+    {
+      "assay": "DN7A_SACS2_Tsuboyama_2023_1JIC",
+      "component": "DN7A_SACS2_Tsuboyama_2023_1JIC",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 55,
+      "uniprot_id": "DN7A_SACS2"
+    },
+    {
+      "assay": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
+      "component": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 65,
+      "uniprot_id": "DNJA1_HUMAN"
+    },
+    {
+      "assay": "DOCK1_MOUSE_Tsuboyama_2023_2M0Y",
+      "component": "DOCK1_MOUSE_Tsuboyama_2023_2M0Y",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 66,
+      "uniprot_id": "DOCK1_MOUSE"
+    },
+    {
+      "assay": "DYR_ECOLI_Nguyen_2023",
+      "component": "DYR_ECOLI_Nguyen_2023",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 159,
+      "uniprot_id": "DYR_ECOLI"
+    },
+    {
+      "assay": "DYR_ECOLI_Thompson_2019",
+      "component": "DYR_ECOLI_Nguyen_2023",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 159,
+      "uniprot_id": "DYR_ECOLI"
+    },
+    {
+      "assay": "ENVZ_ECOLI_Ghose_2023",
+      "component": "ENVZ_ECOLI_Ghose_2023",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 60,
+      "uniprot_id": "ENVZ_ECOLI"
+    },
+    {
+      "assay": "ENV_HV1B9_DuenasDecamp_2016",
+      "component": "A0A192B1T2_9HIV1_Haddox_2018",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 853,
+      "uniprot_id": "ENV_HV1B9"
+    },
+    {
+      "assay": "ENV_HV1BR_Haddox_2016",
+      "component": "A0A192B1T2_9HIV1_Haddox_2018",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 861,
+      "uniprot_id": "ENV_HV1BR"
+    },
+    {
+      "assay": "EPHB2_HUMAN_Tsuboyama_2023_1F0M",
+      "component": "EPHB2_HUMAN_Tsuboyama_2023_1F0M",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 66,
+      "uniprot_id": "EPHB2_HUMAN"
+    },
+    {
+      "assay": "ERBB2_HUMAN_Elazar_2016",
+      "component": "ERBB2_HUMAN_Elazar_2016",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 1255,
+      "uniprot_id": "ERBB2_HUMAN"
+    },
+    {
+      "assay": "ESTA_BACSU_Nutschel_2020",
+      "component": "ESTA_BACSU_Nutschel_2020",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 212,
+      "uniprot_id": "ESTA_BACSU"
+    },
+    {
+      "assay": "F7YBW8_MESOW_Aakre_2015",
+      "component": "F7YBW8_MESOW_Aakre_2015",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 93,
+      "uniprot_id": "F7YBW8_MESOW"
+    },
+    {
+      "assay": "F7YBW8_MESOW_Ding_2023",
+      "component": "F7YBW8_MESOW_Aakre_2015",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 93,
+      "uniprot_id": "F7YBW8_MESOW"
+    },
+    {
+      "assay": "FECA_ECOLI_Tsuboyama_2023_2D1U",
+      "component": "FECA_ECOLI_Tsuboyama_2023_2D1U",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 72,
+      "uniprot_id": "FECA_ECOLI"
+    },
+    {
+      "assay": "FKBP3_HUMAN_Tsuboyama_2023_2KFV",
+      "component": "FKBP3_HUMAN_Tsuboyama_2023_2KFV",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 69,
+      "uniprot_id": "FKBP3_HUMAN"
+    },
+    {
+      "assay": "GAL4_YEAST_Kitzman_2015",
+      "component": "GAL4_YEAST_Kitzman_2015",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 881,
+      "uniprot_id": "GAL4_YEAST"
+    },
+    {
+      "assay": "GCN4_YEAST_Staller_2018",
+      "component": "GCN4_YEAST_Staller_2018",
+      "endpoint": "binding",
+      "split": "test",
+      "target_length": 281,
+      "uniprot_id": "GCN4_YEAST"
+    },
+    {
+      "assay": "GDIA_HUMAN_Silverstein_2021",
+      "component": "GDIA_HUMAN_Silverstein_2021",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 447,
+      "uniprot_id": "GDIA_HUMAN"
+    },
+    {
+      "assay": "GFP_AEQVI_Sarkisyan_2016",
+      "component": "GFP_AEQVI_Sarkisyan_2016",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 238,
+      "uniprot_id": "GFP_AEQVI"
+    },
+    {
+      "assay": "GLPA_HUMAN_Elazar_2016",
+      "component": "GLPA_HUMAN_Elazar_2016",
+      "endpoint": "expression",
+      "split": "test",
+      "target_length": 150,
+      "uniprot_id": "GLPA_HUMAN"
+    },
+    {
+      "assay": "GRB2_HUMAN_Faure_2021",
+      "component": "GRB2_HUMAN_Faure_2021",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 217,
+      "uniprot_id": "GRB2_HUMAN"
+    },
+    {
+      "assay": "HCP_LAMBD_Tsuboyama_2023_2L6Q",
+      "component": "HCP_LAMBD_Tsuboyama_2023_2L6Q",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 55,
+      "uniprot_id": "HCP_LAMBD"
+    },
+    {
+      "assay": "HECD1_HUMAN_Tsuboyama_2023_3DKM",
+      "component": "HECD1_HUMAN_Tsuboyama_2023_3DKM",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 72,
+      "uniprot_id": "HECD1_HUMAN"
+    },
+    {
+      "assay": "HEM3_HUMAN_Loggerenberg_2023",
+      "component": "HEM3_HUMAN_Loggerenberg_2023",
+      "endpoint": "activity",
+      "split": "test",
+      "target_length": 361,
+      "uniprot_id": "HEM3_HUMAN"
+    },
+    {
+      "assay": "HIS7_YEAST_Pokusaeva_2019",
+      "component": "HIS7_YEAST_Pokusaeva_2019",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 220,
+      "uniprot_id": "HIS7_YEAST"
+    },
+    {
+      "assay": "HMDH_HUMAN_Jiang_2019",
+      "component": "HMDH_HUMAN_Jiang_2019",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 888,
+      "uniprot_id": "HMDH_HUMAN"
+    },
+    {
+      "assay": "HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2",
+      "component": "HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 709,
+      "uniprot_id": "HSP82_YEAST"
+    },
+    {
+      "assay": "HSP82_YEAST_Flynn_2019",
+      "component": "HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 709,
+      "uniprot_id": "HSP82_YEAST"
+    },
+    {
+      "assay": "HSP82_YEAST_Mishra_2016",
+      "component": "HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 709,
+      "uniprot_id": "HSP82_YEAST"
+    },
+    {
+      "assay": "HXK4_HUMAN_Gersing_2022_activity",
+      "component": "HXK4_HUMAN_Gersing_2022_activity",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 465,
+      "uniprot_id": "HXK4_HUMAN"
+    },
+    {
+      "assay": "HXK4_HUMAN_Gersing_2023_abundance",
+      "component": "HXK4_HUMAN_Gersing_2022_activity",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 465,
+      "uniprot_id": "HXK4_HUMAN"
+    },
+    {
+      "assay": "I6TAH8_I68A0_Doud_2015",
+      "component": "I6TAH8_I68A0_Doud_2015",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 498,
+      "uniprot_id": "I6TAH8_I68A0"
+    },
+    {
+      "assay": "IF1_ECOLI_Kelsic_2016",
+      "component": "IF1_ECOLI_Kelsic_2016",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 72,
+      "uniprot_id": "IF1_ECOLI"
+    },
+    {
+      "assay": "ILF3_HUMAN_Tsuboyama_2023_2L33",
+      "component": "ILF3_HUMAN_Tsuboyama_2023_2L33",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 71,
+      "uniprot_id": "ILF3_HUMAN"
+    },
+    {
+      "assay": "ISDH_STAAW_Tsuboyama_2023_2LHR",
+      "component": "ISDH_STAAW_Tsuboyama_2023_2LHR",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 55,
+      "uniprot_id": "ISDH_STAAW"
+    },
+    {
+      "assay": "KCNE1_HUMAN_Muhammad_2023_expression",
+      "component": "KCNE1_HUMAN_Muhammad_2023_expression",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 129,
+      "uniprot_id": "KCNE1_HUMAN"
+    },
+    {
+      "assay": "KCNE1_HUMAN_Muhammad_2023_function",
+      "component": "KCNE1_HUMAN_Muhammad_2023_expression",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 129,
+      "uniprot_id": "KCNE1_HUMAN"
+    },
+    {
+      "assay": "KCNH2_HUMAN_Kozek_2020",
+      "component": "KCNH2_HUMAN_Kozek_2020",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 1159,
+      "uniprot_id": "KCNH2_HUMAN"
+    },
+    {
+      "assay": "KCNJ2_MOUSE_Coyote-Maestas_2022_function",
+      "component": "KCNJ2_MOUSE_Coyote-Maestas_2022_function",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 428,
+      "uniprot_id": "KCNJ2_MOUSE"
+    },
+    {
+      "assay": "KCNJ2_MOUSE_Coyote-Maestas_2022_surface",
+      "component": "KCNJ2_MOUSE_Coyote-Maestas_2022_function",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 428,
+      "uniprot_id": "KCNJ2_MOUSE"
+    },
+    {
+      "assay": "KKA2_KLEPN_Melnikov_2014",
+      "component": "KKA2_KLEPN_Melnikov_2014",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 264,
+      "uniprot_id": "KKA2_KLEPN"
+    },
+    {
+      "assay": "LGK_LIPST_Klesmith_2015",
+      "component": "LGK_LIPST_Klesmith_2015",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 439,
+      "uniprot_id": "LGK_LIPST"
+    },
+    {
+      "assay": "LYAM1_HUMAN_Elazar_2016",
+      "component": "LYAM1_HUMAN_Elazar_2016",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 372,
+      "uniprot_id": "LYAM1_HUMAN"
+    },
+    {
+      "assay": "MAFG_MOUSE_Tsuboyama_2023_1K1V",
+      "component": "MAFG_MOUSE_Tsuboyama_2023_1K1V",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 41,
+      "uniprot_id": "MAFG_MOUSE"
+    },
+    {
+      "assay": "MBD11_ARATH_Tsuboyama_2023_6ACV",
+      "component": "MBD11_ARATH_Tsuboyama_2023_6ACV",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 66,
+      "uniprot_id": "MBD11_ARATH"
+    },
+    {
+      "assay": "MET_HUMAN_Estevam_2023",
+      "component": "MET_HUMAN_Estevam_2023",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 287,
+      "uniprot_id": "MET_HUMAN"
+    },
+    {
+      "assay": "MK01_HUMAN_Brenan_2016",
+      "component": "MK01_HUMAN_Brenan_2016",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 360,
+      "uniprot_id": "MK01_HUMAN"
+    },
+    {
+      "assay": "MLAC_ECOLI_MacRae_2023",
+      "component": "MLAC_ECOLI_MacRae_2023",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 211,
+      "uniprot_id": "MLAC_ECOLI"
+    },
+    {
+      "assay": "MSH2_HUMAN_Jia_2020",
+      "component": "MSH2_HUMAN_Jia_2020",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 934,
+      "uniprot_id": "MSH2_HUMAN"
+    },
+    {
+      "assay": "MTH3_HAEAE_RockahShmuel_2015",
+      "component": "MTH3_HAEAE_RockahShmuel_2015",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 330,
+      "uniprot_id": "MTH3_HAEAE"
+    },
+    {
+      "assay": "MTHR_HUMAN_Weile_2021",
+      "component": "MTHR_HUMAN_Weile_2021",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 656,
+      "uniprot_id": "MTHR_HUMAN"
+    },
+    {
+      "assay": "MYO3_YEAST_Tsuboyama_2023_2BTT",
+      "component": "MYO3_YEAST_Tsuboyama_2023_2BTT",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 61,
+      "uniprot_id": "MYO3_YEAST"
+    },
+    {
+      "assay": "NCAP_I34A1_Doud_2015",
+      "component": "I6TAH8_I68A0_Doud_2015",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 498,
+      "uniprot_id": "NCAP_I34A1"
+    },
+    {
+      "assay": "NKX31_HUMAN_Tsuboyama_2023_2L9R",
+      "component": "NKX31_HUMAN_Tsuboyama_2023_2L9R",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 61,
+      "uniprot_id": "NKX31_HUMAN"
+    },
+    {
+      "assay": "NPC1_HUMAN_Erwood_2022_HEK293T",
+      "component": "NPC1_HUMAN_Erwood_2022_HEK293T",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 1278,
+      "uniprot_id": "NPC1_HUMAN"
+    },
+    {
+      "assay": "NPC1_HUMAN_Erwood_2022_RPE1",
+      "component": "NPC1_HUMAN_Erwood_2022_HEK293T",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 1278,
+      "uniprot_id": "NPC1_HUMAN"
+    },
+    {
+      "assay": "NRAM_I33A0_Jiang_2016",
+      "component": "NRAM_I33A0_Jiang_2016",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 453,
+      "uniprot_id": "NRAM_I33A0"
+    },
+    {
+      "assay": "NUD15_HUMAN_Suiter_2020",
+      "component": "NUD15_HUMAN_Suiter_2020",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 164,
+      "uniprot_id": "NUD15_HUMAN"
+    },
+    {
+      "assay": "NUSA_ECOLI_Tsuboyama_2023_1WCL",
+      "component": "NUSA_ECOLI_Tsuboyama_2023_1WCL",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 69,
+      "uniprot_id": "NUSA_ECOLI"
+    },
+    {
+      "assay": "NUSG_MYCTU_Tsuboyama_2023_2MI6",
+      "component": "NUSG_MYCTU_Tsuboyama_2023_2MI6",
+      "endpoint": "stability",
+      "split": "test",
+      "target_length": 55,
+      "uniprot_id": "NUSG_MYCTU"
+    },
+    {
+      "assay": "OBSCN_HUMAN_Tsuboyama_2023_1V1C",
+      "component": "OBSCN_HUMAN_Tsuboyama_2023_1V1C",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 65,
+      "uniprot_id": "OBSCN_HUMAN"
+    },
+    {
+      "assay": "ODP2_GEOSE_Tsuboyama_2023_1W4G",
+      "component": "ODP2_GEOSE_Tsuboyama_2023_1W4G",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 44,
+      "uniprot_id": "ODP2_GEOSE"
+    },
+    {
+      "assay": "OPSD_HUMAN_Wan_2019",
+      "component": "OPSD_HUMAN_Wan_2019",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 348,
+      "uniprot_id": "OPSD_HUMAN"
+    },
+    {
+      "assay": "OTC_HUMAN_Lo_2023",
+      "component": "OTC_HUMAN_Lo_2023",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 354,
+      "uniprot_id": "OTC_HUMAN"
+    },
+    {
+      "assay": "OTU7A_HUMAN_Tsuboyama_2023_2L2D",
+      "component": "OTU7A_HUMAN_Tsuboyama_2023_2L2D",
+      "endpoint": "stability",
+      "split": "test",
+      "target_length": 42,
+      "uniprot_id": "OTU7A_HUMAN"
+    },
+    {
+      "assay": "OXDA_RHOTO_Vanella_2023_activity",
+      "component": "OXDA_RHOTO_Vanella_2023_activity",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 364,
+      "uniprot_id": "OXDA_RHOTO"
+    },
+    {
+      "assay": "OXDA_RHOTO_Vanella_2023_expression",
+      "component": "OXDA_RHOTO_Vanella_2023_activity",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 364,
+      "uniprot_id": "OXDA_RHOTO"
+    },
+    {
+      "assay": "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+      "component": "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 393,
+      "uniprot_id": "P53_HUMAN"
+    },
+    {
+      "assay": "P53_HUMAN_Giacomelli_2018_Null_Nutlin",
+      "component": "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 393,
+      "uniprot_id": "P53_HUMAN"
+    },
+    {
+      "assay": "P53_HUMAN_Giacomelli_2018_WT_Nutlin",
+      "component": "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 393,
+      "uniprot_id": "P53_HUMAN"
+    },
+    {
+      "assay": "P53_HUMAN_Kotler_2018",
+      "component": "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 393,
+      "uniprot_id": "P53_HUMAN"
+    },
+    {
+      "assay": "P84126_THETH_Chan_2017",
+      "component": "P84126_THETH_Chan_2017",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 254,
+      "uniprot_id": "P84126_THETH"
+    },
+    {
+      "assay": "PABP_YEAST_Melamed_2013",
+      "component": "PABP_YEAST_Melamed_2013",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 577,
+      "uniprot_id": "PABP_YEAST"
+    },
+    {
+      "assay": "PAI1_HUMAN_Huttinger_2021",
+      "component": "PAI1_HUMAN_Huttinger_2021",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 402,
+      "uniprot_id": "PAI1_HUMAN"
+    },
+    {
+      "assay": "PA_I34A1_Wu_2015",
+      "component": "PA_I34A1_Wu_2015",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 716,
+      "uniprot_id": "PA_I34A1"
+    },
+    {
+      "assay": "PHOT_CHLRE_Chen_2023",
+      "component": "PHOT_CHLRE_Chen_2023",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 118,
+      "uniprot_id": "PHOT_CHLRE"
+    },
+    {
+      "assay": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
+      "component": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 39,
+      "uniprot_id": "PIN1_HUMAN"
+    },
+    {
+      "assay": "PITX2_HUMAN_Tsuboyama_2023_2L7M",
+      "component": "PITX2_HUMAN_Tsuboyama_2023_2L7M",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 52,
+      "uniprot_id": "PITX2_HUMAN"
+    },
+    {
+      "assay": "PKN1_HUMAN_Tsuboyama_2023_1URF",
+      "component": "PKN1_HUMAN_Tsuboyama_2023_1URF",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 71,
+      "uniprot_id": "PKN1_HUMAN"
+    },
+    {
+      "assay": "POLG_CXB3N_Mattenberger_2021",
+      "component": "POLG_CXB3N_Mattenberger_2021",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 2185,
+      "uniprot_id": "POLG_CXB3N"
+    },
+    {
+      "assay": "POLG_DEN26_Suphatrakul_2023",
+      "component": "POLG_DEN26_Suphatrakul_2023",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 900,
+      "uniprot_id": "POLG_DEN26"
+    },
+    {
+      "assay": "POLG_HCVJF_Qi_2014",
+      "component": "POLG_HCVJF_Qi_2014",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 3033,
+      "uniprot_id": "POLG_HCVJF"
+    },
+    {
+      "assay": "POLG_PESV_Tsuboyama_2023_2MXD",
+      "component": "POLG_PESV_Tsuboyama_2023_2MXD",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 53,
+      "uniprot_id": "POLG_PESV"
+    },
+    {
+      "assay": "PPARG_HUMAN_Majithia_2016",
+      "component": "PPARG_HUMAN_Majithia_2016",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 505,
+      "uniprot_id": "PPARG_HUMAN"
+    },
+    {
+      "assay": "PPM1D_HUMAN_Miller_2022",
+      "component": "PPM1D_HUMAN_Miller_2022",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 605,
+      "uniprot_id": "PPM1D_HUMAN"
+    },
+    {
+      "assay": "PR40A_HUMAN_Tsuboyama_2023_1UZC",
+      "component": "PR40A_HUMAN_Tsuboyama_2023_1UZC",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 63,
+      "uniprot_id": "PR40A_HUMAN"
+    },
+    {
+      "assay": "PRKN_HUMAN_Clausen_2023",
+      "component": "PRKN_HUMAN_Clausen_2023",
+      "endpoint": "expression",
+      "split": "test",
+      "target_length": 465,
+      "uniprot_id": "PRKN_HUMAN"
+    },
+    {
+      "assay": "PSAE_PICP2_Tsuboyama_2023_1PSE",
+      "component": "PSAE_PICP2_Tsuboyama_2023_1PSE",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 68,
+      "uniprot_id": "PSAE_PICP2"
+    },
+    {
+      "assay": "PTEN_HUMAN_Matreyek_2021",
+      "component": "PTEN_HUMAN_Matreyek_2021",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 403,
+      "uniprot_id": "PTEN_HUMAN"
+    },
+    {
+      "assay": "PTEN_HUMAN_Mighell_2018",
+      "component": "PTEN_HUMAN_Matreyek_2021",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 403,
+      "uniprot_id": "PTEN_HUMAN"
+    },
+    {
+      "assay": "Q2N0S5_9HIV1_Haddox_2018",
+      "component": "A0A192B1T2_9HIV1_Haddox_2018",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 860,
+      "uniprot_id": "Q2N0S5_9HIV1"
+    },
+    {
+      "assay": "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR",
+      "component": "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR",
+      "endpoint": "binding",
+      "split": "test",
+      "target_length": 365,
+      "uniprot_id": "Q53Z42_HUMAN"
+    },
+    {
+      "assay": "Q53Z42_HUMAN_McShan_2019_expression",
+      "component": "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR",
+      "endpoint": "expression",
+      "split": "test",
+      "target_length": 365,
+      "uniprot_id": "Q53Z42_HUMAN"
+    },
+    {
+      "assay": "Q59976_STRSQ_Romero_2015",
+      "component": "Q59976_STRSQ_Romero_2015",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 501,
+      "uniprot_id": "Q59976_STRSQ"
+    },
+    {
+      "assay": "Q6WV12_9MAXI_Somermeyer_2022",
+      "component": "Q6WV12_9MAXI_Somermeyer_2022",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 222,
+      "uniprot_id": "Q6WV12_9MAXI"
+    },
+    {
+      "assay": "Q837P4_ENTFA_Meier_2023",
+      "component": "Q837P4_ENTFA_Meier_2023",
+      "endpoint": "activity",
+      "split": "test",
+      "target_length": 589,
+      "uniprot_id": "Q837P4_ENTFA"
+    },
+    {
+      "assay": "Q837P5_ENTFA_Meier_2023",
+      "component": "Q837P5_ENTFA_Meier_2023",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 571,
+      "uniprot_id": "Q837P5_ENTFA"
+    },
+    {
+      "assay": "Q8WTC7_9CNID_Somermeyer_2022",
+      "component": "GFP_AEQVI_Sarkisyan_2016",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 238,
+      "uniprot_id": "Q8WTC7_9CNID"
+    },
+    {
+      "assay": "R1AB_SARS2_Flynn_2022",
+      "component": "R1AB_SARS2_Flynn_2022",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 306,
+      "uniprot_id": "R1AB_SARS2"
+    },
+    {
+      "assay": "RAD_ANTMA_Tsuboyama_2023_2CJJ",
+      "component": "RAD_ANTMA_Tsuboyama_2023_2CJJ",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 54,
+      "uniprot_id": "RAD_ANTMA"
+    },
+    {
+      "assay": "RAF1_HUMAN_Zinkus-Boltz_2019",
+      "component": "RAF1_HUMAN_Zinkus-Boltz_2019",
+      "endpoint": "organismal_fitness",
+      "split": "test",
+      "target_length": 648,
+      "uniprot_id": "RAF1_HUMAN"
+    },
+    {
+      "assay": "RASH_HUMAN_Bandaru_2017",
+      "component": "RASH_HUMAN_Bandaru_2017",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 189,
+      "uniprot_id": "RASH_HUMAN"
+    },
+    {
+      "assay": "RASK_HUMAN_Weng_2022_abundance",
+      "component": "RASH_HUMAN_Bandaru_2017",
+      "endpoint": "expression",
+      "split": "valid",
+      "target_length": 188,
+      "uniprot_id": "RASK_HUMAN"
+    },
+    {
+      "assay": "RASK_HUMAN_Weng_2022_binding-DARPin_K55",
+      "component": "RASH_HUMAN_Bandaru_2017",
+      "endpoint": "binding",
+      "split": "valid",
+      "target_length": 188,
+      "uniprot_id": "RASK_HUMAN"
+    },
+    {
+      "assay": "RBP1_HUMAN_Tsuboyama_2023_2KWH",
+      "component": "RBP1_HUMAN_Tsuboyama_2023_2KWH",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 52,
+      "uniprot_id": "RBP1_HUMAN"
+    },
+    {
+      "assay": "RCD1_ARATH_Tsuboyama_2023_5OAO",
+      "component": "RCD1_ARATH_Tsuboyama_2023_5OAO",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 57,
+      "uniprot_id": "RCD1_ARATH"
+    },
+    {
+      "assay": "RCRO_LAMBD_Tsuboyama_2023_1ORC",
+      "component": "RCRO_LAMBD_Tsuboyama_2023_1ORC",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 63,
+      "uniprot_id": "RCRO_LAMBD"
+    },
+    {
+      "assay": "RD23A_HUMAN_Tsuboyama_2023_1IFY",
+      "component": "RD23A_HUMAN_Tsuboyama_2023_1IFY",
+      "endpoint": "stability",
+      "split": "test",
+      "target_length": 44,
+      "uniprot_id": "RD23A_HUMAN"
+    },
+    {
+      "assay": "RDRP_I33A0_Li_2023",
+      "component": "RDRP_I33A0_Li_2023",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 757,
+      "uniprot_id": "RDRP_I33A0"
+    },
+    {
+      "assay": "REV_HV1H2_Fernandes_2016",
+      "component": "REV_HV1H2_Fernandes_2016",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 116,
+      "uniprot_id": "REV_HV1H2"
+    },
+    {
+      "assay": "RFAH_ECOLI_Tsuboyama_2023_2LCL",
+      "component": "RFAH_ECOLI_Tsuboyama_2023_2LCL",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 55,
+      "uniprot_id": "RFAH_ECOLI"
+    },
+    {
+      "assay": "RL20_AQUAE_Tsuboyama_2023_1GYZ",
+      "component": "RL20_AQUAE_Tsuboyama_2023_1GYZ",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 59,
+      "uniprot_id": "RL20_AQUAE"
+    },
+    {
+      "assay": "RL40A_YEAST_Mavor_2016",
+      "component": "RL40A_YEAST_Mavor_2016",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 128,
+      "uniprot_id": "RL40A_YEAST"
+    },
+    {
+      "assay": "RL40A_YEAST_Roscoe_2013",
+      "component": "RL40A_YEAST_Mavor_2016",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 128,
+      "uniprot_id": "RL40A_YEAST"
+    },
+    {
+      "assay": "RL40A_YEAST_Roscoe_2014",
+      "component": "RL40A_YEAST_Mavor_2016",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 128,
+      "uniprot_id": "RL40A_YEAST"
+    },
+    {
+      "assay": "RNC_ECOLI_Weeks_2023",
+      "component": "RNC_ECOLI_Weeks_2023",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 226,
+      "uniprot_id": "RNC_ECOLI"
+    },
+    {
+      "assay": "RPC1_BP434_Tsuboyama_2023_1R69",
+      "component": "RPC1_BP434_Tsuboyama_2023_1R69",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 61,
+      "uniprot_id": "RPC1_BP434"
+    },
+    {
+      "assay": "RPC1_LAMBD_Li_2019_high-expression",
+      "component": "RPC1_LAMBD_Li_2019_high-expression",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 237,
+      "uniprot_id": "RPC1_LAMBD"
+    },
+    {
+      "assay": "RPC1_LAMBD_Li_2019_low-expression",
+      "component": "RPC1_LAMBD_Li_2019_high-expression",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 237,
+      "uniprot_id": "RPC1_LAMBD"
+    },
+    {
+      "assay": "RS15_GEOSE_Tsuboyama_2023_1A32",
+      "component": "RS15_GEOSE_Tsuboyama_2023_1A32",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 63,
+      "uniprot_id": "RS15_GEOSE"
+    },
+    {
+      "assay": "S22A1_HUMAN_Yee_2023_abundance",
+      "component": "S22A1_HUMAN_Yee_2023_abundance",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 553,
+      "uniprot_id": "S22A1_HUMAN"
+    },
+    {
+      "assay": "S22A1_HUMAN_Yee_2023_activity",
+      "component": "S22A1_HUMAN_Yee_2023_abundance",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 553,
+      "uniprot_id": "S22A1_HUMAN"
+    },
+    {
+      "assay": "SAV1_MOUSE_Tsuboyama_2023_2YSB",
+      "component": "SAV1_MOUSE_Tsuboyama_2023_2YSB",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 43,
+      "uniprot_id": "SAV1_MOUSE"
+    },
+    {
+      "assay": "SBI_STAAM_Tsuboyama_2023_2JVG",
+      "component": "SBI_STAAM_Tsuboyama_2023_2JVG",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 56,
+      "uniprot_id": "SBI_STAAM"
+    },
+    {
+      "assay": "SC6A4_HUMAN_Young_2021",
+      "component": "SC6A4_HUMAN_Young_2021",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 630,
+      "uniprot_id": "SC6A4_HUMAN"
+    },
+    {
+      "assay": "SCIN_STAAR_Tsuboyama_2023_2QFF",
+      "component": "SCIN_STAAR_Tsuboyama_2023_2QFF",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 70,
+      "uniprot_id": "SCIN_STAAR"
+    },
+    {
+      "assay": "SCN5A_HUMAN_Glazer_2019",
+      "component": "SCN5A_HUMAN_Glazer_2019",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 2016,
+      "uniprot_id": "SCN5A_HUMAN"
+    },
+    {
+      "assay": "SDA_BACSU_Tsuboyama_2023_1PV0",
+      "component": "SDA_BACSU_Tsuboyama_2023_1PV0",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 44,
+      "uniprot_id": "SDA_BACSU"
+    },
+    {
+      "assay": "SERC_HUMAN_Xie_2023",
+      "component": "SERC_HUMAN_Xie_2023",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 370,
+      "uniprot_id": "SERC_HUMAN"
+    },
+    {
+      "assay": "SHOC2_HUMAN_Kwon_2022",
+      "component": "SHOC2_HUMAN_Kwon_2022",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 582,
+      "uniprot_id": "SHOC2_HUMAN"
+    },
+    {
+      "assay": "SOX30_HUMAN_Tsuboyama_2023_7JJK",
+      "component": "SOX30_HUMAN_Tsuboyama_2023_7JJK",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 57,
+      "uniprot_id": "SOX30_HUMAN"
+    },
+    {
+      "assay": "SPA_STAAU_Tsuboyama_2023_1LP1",
+      "component": "SPA_STAAU_Tsuboyama_2023_1LP1",
+      "endpoint": "stability",
+      "split": "test",
+      "target_length": 55,
+      "uniprot_id": "SPA_STAAU"
+    },
+    {
+      "assay": "SPG1_STRSG_Olson_2014",
+      "component": "SPG1_STRSG_Olson_2014",
+      "endpoint": "binding",
+      "split": "train",
+      "target_length": 448,
+      "uniprot_id": "SPG1_STRSG"
+    },
+    {
+      "assay": "SPG1_STRSG_Wu_2016",
+      "component": "SPG1_STRSG_Olson_2014",
+      "endpoint": "binding",
+      "split": "train",
+      "target_length": 448,
+      "uniprot_id": "SPG1_STRSG"
+    },
+    {
+      "assay": "SPG2_STRSG_Tsuboyama_2023_5UBS",
+      "component": "SPG2_STRSG_Tsuboyama_2023_5UBS",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 56,
+      "uniprot_id": "SPG2_STRSG"
+    },
+    {
+      "assay": "SPIKE_SARS2_Starr_2020_binding",
+      "component": "SPIKE_SARS2_Starr_2020_binding",
+      "endpoint": "binding",
+      "split": "train",
+      "target_length": 1273,
+      "uniprot_id": "SPIKE_SARS2"
+    },
+    {
+      "assay": "SPIKE_SARS2_Starr_2020_expression",
+      "component": "SPIKE_SARS2_Starr_2020_binding",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 1273,
+      "uniprot_id": "SPIKE_SARS2"
+    },
+    {
+      "assay": "SPTN1_CHICK_Tsuboyama_2023_1TUD",
+      "component": "SPTN1_CHICK_Tsuboyama_2023_1TUD",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 60,
+      "uniprot_id": "SPTN1_CHICK"
+    },
+    {
+      "assay": "SQSTM_MOUSE_Tsuboyama_2023_2RRU",
+      "component": "SQSTM_MOUSE_Tsuboyama_2023_2RRU",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 40,
+      "uniprot_id": "SQSTM_MOUSE"
+    },
+    {
+      "assay": "SR43C_ARATH_Tsuboyama_2023_2N88",
+      "component": "SR43C_ARATH_Tsuboyama_2023_2N88",
+      "endpoint": "stability",
+      "split": "test",
+      "target_length": 48,
+      "uniprot_id": "SR43C_ARATH"
+    },
+    {
+      "assay": "SRBS1_HUMAN_Tsuboyama_2023_2O2W",
+      "component": "SRBS1_HUMAN_Tsuboyama_2023_2O2W",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 67,
+      "uniprot_id": "SRBS1_HUMAN"
+    },
+    {
+      "assay": "SRC_HUMAN_Ahler_2019",
+      "component": "SRC_HUMAN_Ahler_2019",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 536,
+      "uniprot_id": "SRC_HUMAN"
+    },
+    {
+      "assay": "SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM",
+      "component": "SRC_HUMAN_Ahler_2019",
+      "endpoint": "activity",
+      "split": "valid",
+      "target_length": 536,
+      "uniprot_id": "SRC_HUMAN"
+    },
+    {
+      "assay": "SRC_HUMAN_Nguyen_2022",
+      "component": "SRC_HUMAN_Ahler_2019",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 536,
+      "uniprot_id": "SRC_HUMAN"
+    },
+    {
+      "assay": "SUMO1_HUMAN_Weile_2017",
+      "component": "SUMO1_HUMAN_Weile_2017",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 101,
+      "uniprot_id": "SUMO1_HUMAN"
+    },
+    {
+      "assay": "SYUA_HUMAN_Newberry_2020",
+      "component": "SYUA_HUMAN_Newberry_2020",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 140,
+      "uniprot_id": "SYUA_HUMAN"
+    },
+    {
+      "assay": "TADBP_HUMAN_Bolognesi_2019",
+      "component": "TADBP_HUMAN_Bolognesi_2019",
+      "endpoint": "organismal_fitness",
+      "split": "valid",
+      "target_length": 414,
+      "uniprot_id": "TADBP_HUMAN"
+    },
+    {
+      "assay": "TAT_HV1BR_Fernandes_2016",
+      "component": "TAT_HV1BR_Fernandes_2016",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 86,
+      "uniprot_id": "TAT_HV1BR"
+    },
+    {
+      "assay": "TCRG1_MOUSE_Tsuboyama_2023_1E0L",
+      "component": "TCRG1_MOUSE_Tsuboyama_2023_1E0L",
+      "endpoint": "stability",
+      "split": "valid",
+      "target_length": 37,
+      "uniprot_id": "TCRG1_MOUSE"
+    },
+    {
+      "assay": "THO1_YEAST_Tsuboyama_2023_2WQG",
+      "component": "THO1_YEAST_Tsuboyama_2023_2WQG",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 41,
+      "uniprot_id": "THO1_YEAST"
+    },
+    {
+      "assay": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
+      "component": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 59,
+      "uniprot_id": "TNKS2_HUMAN"
+    },
+    {
+      "assay": "TPK1_HUMAN_Weile_2017",
+      "component": "TPK1_HUMAN_Weile_2017",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 243,
+      "uniprot_id": "TPK1_HUMAN"
+    },
+    {
+      "assay": "TPMT_HUMAN_Matreyek_2018",
+      "component": "TPMT_HUMAN_Matreyek_2018",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 245,
+      "uniprot_id": "TPMT_HUMAN"
+    },
+    {
+      "assay": "TPOR_HUMAN_Bridgford_2020",
+      "component": "TPOR_HUMAN_Bridgford_2020",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 635,
+      "uniprot_id": "TPOR_HUMAN"
+    },
+    {
+      "assay": "TRPC_SACS2_Chan_2017",
+      "component": "TRPC_SACS2_Chan_2017",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 248,
+      "uniprot_id": "TRPC_SACS2"
+    },
+    {
+      "assay": "TRPC_THEMA_Chan_2017",
+      "component": "TRPC_THEMA_Chan_2017",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 252,
+      "uniprot_id": "TRPC_THEMA"
+    },
+    {
+      "assay": "UBC9_HUMAN_Weile_2017",
+      "component": "UBC9_HUMAN_Weile_2017",
+      "endpoint": "organismal_fitness",
+      "split": "train",
+      "target_length": 159,
+      "uniprot_id": "UBC9_HUMAN"
+    },
+    {
+      "assay": "UBE4B_HUMAN_Tsuboyama_2023_3L1X",
+      "component": "UBE4B_HUMAN_Tsuboyama_2023_3L1X",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 69,
+      "uniprot_id": "UBE4B_HUMAN"
+    },
+    {
+      "assay": "UBE4B_MOUSE_Starita_2013",
+      "component": "UBE4B_MOUSE_Starita_2013",
+      "endpoint": "activity",
+      "split": "test",
+      "target_length": 1173,
+      "uniprot_id": "UBE4B_MOUSE"
+    },
+    {
+      "assay": "UBR5_HUMAN_Tsuboyama_2023_1I2T",
+      "component": "UBR5_HUMAN_Tsuboyama_2023_1I2T",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 58,
+      "uniprot_id": "UBR5_HUMAN"
+    },
+    {
+      "assay": "VG08_BPP22_Tsuboyama_2023_2GP8",
+      "component": "VG08_BPP22_Tsuboyama_2023_2GP8",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 40,
+      "uniprot_id": "VG08_BPP22"
+    },
+    {
+      "assay": "VILI_CHICK_Tsuboyama_2023_1YU5",
+      "component": "VILI_CHICK_Tsuboyama_2023_1YU5",
+      "endpoint": "stability",
+      "split": "test",
+      "target_length": 65,
+      "uniprot_id": "VILI_CHICK"
+    },
+    {
+      "assay": "VKOR1_HUMAN_Chiasson_2020_abundance",
+      "component": "VKOR1_HUMAN_Chiasson_2020_abundance",
+      "endpoint": "expression",
+      "split": "train",
+      "target_length": 163,
+      "uniprot_id": "VKOR1_HUMAN"
+    },
+    {
+      "assay": "VKOR1_HUMAN_Chiasson_2020_activity",
+      "component": "VKOR1_HUMAN_Chiasson_2020_abundance",
+      "endpoint": "activity",
+      "split": "train",
+      "target_length": 163,
+      "uniprot_id": "VKOR1_HUMAN"
+    },
+    {
+      "assay": "VRPI_BPT7_Tsuboyama_2023_2WNM",
+      "component": "VRPI_BPT7_Tsuboyama_2023_2WNM",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 56,
+      "uniprot_id": "VRPI_BPT7"
+    },
+    {
+      "assay": "YAIA_ECOLI_Tsuboyama_2023_2KVT",
+      "component": "YAIA_ECOLI_Tsuboyama_2023_2KVT",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 52,
+      "uniprot_id": "YAIA_ECOLI"
+    },
+    {
+      "assay": "YAP1_HUMAN_Araya_2012",
+      "component": "YAP1_HUMAN_Araya_2012",
+      "endpoint": "binding",
+      "split": "valid",
+      "target_length": 504,
+      "uniprot_id": "YAP1_HUMAN"
+    },
+    {
+      "assay": "YNZC_BACSU_Tsuboyama_2023_2JVD",
+      "component": "YNZC_BACSU_Tsuboyama_2023_2JVD",
+      "endpoint": "stability",
+      "split": "train",
+      "target_length": 39,
+      "uniprot_id": "YNZC_BACSU"
+    }
+  ],
+  "method": {
+    "component_count": 179,
+    "full_remote_homology_claimed": false,
+    "largest_component_assays": 4,
+    "method": "same UniProt identifiers plus connected 128-value bottom-k 5-mer sketch components at Jaccard >= 0.10 and length ratio >= 0.50",
+    "split_assay_counts": {
+      "test": 38,
+      "train": 149,
+      "valid": 30
+    },
+    "split_component_counts": {
+      "test": 34,
+      "train": 123,
+      "valid": 22
+    }
+  },
+  "schema_version": "protein-audit-proteingym-split-manifest/1.0"
+}

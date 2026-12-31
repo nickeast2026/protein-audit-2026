@@ -1,0 +1,379 @@
+{
+  "assays": 38,
+  "by_depth": {
+    "24": {
+      "extra_fit_uplift": 0.3523777399260425,
+      "extra_value_uplift": 0.7410865876897189,
+      "fit_class": {
+        "better_on": 14,
+        "distinguishable_from_zero": false,
+        "interval_95": [
+          -0.025219298245614027,
+          0.046052631578947366
+        ],
+        "mean_difference": 0.010964912280701756,
+        "median_difference": 0.0,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          0.0,
+          0.04166666666666663
+        ],
+        "of": 38
+      },
+      "measured_value": {
+        "better_on": 23,
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          0.021067464724183083,
+          0.20358133524362193
+        ],
+        "mean_difference": 0.10340376406613934,
+        "median_difference": 0.030393283814191818,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          -0.018139570951461792,
+          0.12854166328907013
+        ],
+        "of": 38
+      },
+      "stdlib_fit_uplift": 0.34141282764534076,
+      "stdlib_value_uplift": 0.6376828236235795
+    },
+    "48": {
+      "extra_fit_uplift": 0.34360581010148106,
+      "extra_value_uplift": 0.6987568837296414,
+      "fit_class": {
+        "better_on": 17,
+        "distinguishable_from_zero": false,
+        "interval_95": [
+          -0.025219298245614034,
+          0.018640350877192978
+        ],
+        "mean_difference": -0.0027412280701754376,
+        "median_difference": 0.0,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          0.0,
+          0.02083333333333337
+        ],
+        "of": 38
+      },
+      "measured_value": {
+        "better_on": 21,
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          0.008079821930119866,
+          0.0842254115666851
+        ],
+        "mean_difference": 0.04500724295901723,
+        "median_difference": 0.0138089619576931,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          -0.02208433876512572,
+          0.07113023102283478
+        ],
+        "of": 38
+      },
+      "stdlib_fit_uplift": 0.3463470381716565,
+      "stdlib_value_uplift": 0.6537496407706241
+    },
+    "8": {
+      "extra_fit_uplift": 0.35895668729446356,
+      "extra_value_uplift": 0.7226278363285881,
+      "fit_class": {
+        "better_on": 9,
+        "distinguishable_from_zero": false,
+        "interval_95": [
+          -0.02631578947368421,
+          0.046052631578947366
+        ],
+        "mean_difference": 0.009868421052631578,
+        "median_difference": 0.0,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          0.0,
+          0.0
+        ],
+        "of": 38
+      },
+      "measured_value": {
+        "better_on": 22,
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          0.0021923596137448363,
+          0.19307363587186524
+        ],
+        "mean_difference": 0.09317556479455609,
+        "median_difference": 0.019788682460784912,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          -0.017694850452244282,
+          0.05637267604470253
+        ],
+        "of": 38
+      },
+      "stdlib_fit_uplift": 0.349088266241832,
+      "stdlib_value_uplift": 0.6294522715340319
+    },
+    "96": {
+      "extra_fit_uplift": 0.336478617119025,
+      "extra_value_uplift": 0.6735371748606045,
+      "fit_class": {
+        "better_on": 22,
+        "distinguishable_from_zero": false,
+        "interval_95": [
+          -0.00767543859649123,
+          0.02467105263157893
+        ],
+        "mean_difference": 0.009046052631578939,
+        "median_difference": 0.01041666666666663,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          0.0,
+          0.03125
+        ],
+        "of": 38
+      },
+      "measured_value": {
+        "better_on": 20,
+        "distinguishable_from_zero": true,
+        "interval_95": [
+          0.010885965691781357,
+          0.08078977307138159
+        ],
+        "mean_difference": 0.043784334136369965,
+        "median_difference": 0.007604420185089111,
+        "median_distinguishable_from_zero": false,
+        "median_interval_95": [
+          -0.015148729085922241,
+          0.050107864663004875
+        ],
+        "of": 38
+      },
+      "stdlib_fit_uplift": 0.327432564487446,
+      "stdlib_value_uplift": 0.6297528407242345
+    }
+  },
+  "concentration_at_96": {
+    "assays": 38,
+    "assays_harmed": 18,
+    "assays_helped": 20,
+    "largest_three_gains": [
+      0.37991827726364136,
+      0.3001972958445549,
+      0.24328118562698364
+    ],
+    "median_difference": 0.007604420185089111,
+    "share_of_total_gain_from_the_largest_three": 0.5549910757549322
+  },
+  "conclusion": "the two rankers agree on 44% of the plate on average. Measured-value uplift is clear of zero at k=8, k=24, k=48, k=96; fit-class uplift at no depth.",
+  "depths_where_value_uplift_is_clear_of_zero": [
+    8,
+    24,
+    48,
+    96
+  ],
+  "plate_overlap_at_96": {
+    "identical_plates": 0,
+    "maximum_share": 0.8645833333333334,
+    "mean_share": 0.4396929824561403,
+    "median_share": 0.41145833333333337,
+    "minimum_share": 0.17708333333333334,
+    "per_assay": {
+      "A0A2Z5U3Z0_9INFA_Doud_2016": {
+        "share": 0.40625,
+        "shared_wells": 39,
+        "variants": 5000
+      },
+      "A0A2Z5U3Z0_9INFA_Wu_2014": {
+        "share": 0.4791666666666667,
+        "shared_wells": 46,
+        "variants": 2350
+      },
+      "ADRB2_HUMAN_Jones_2020": {
+        "share": 0.3333333333333333,
+        "shared_wells": 32,
+        "variants": 5000
+      },
+      "ANCSZ_Hobbs_2022": {
+        "share": 0.34375,
+        "shared_wells": 33,
+        "variants": 4670
+      },
+      "C6KNH7_9INFA_Lee_2018": {
+        "share": 0.4166666666666667,
+        "shared_wells": 40,
+        "variants": 5000
+      },
+      "CALM1_HUMAN_Weile_2017": {
+        "share": 0.3125,
+        "shared_wells": 30,
+        "variants": 1813
+      },
+      "CBPA2_HUMAN_Tsuboyama_2023_1O6X": {
+        "share": 0.4375,
+        "shared_wells": 42,
+        "variants": 2068
+      },
+      "CBS_HUMAN_Sun_2020": {
+        "share": 0.1875,
+        "shared_wells": 18,
+        "variants": 5000
+      },
+      "CCR5_HUMAN_Gill_2023": {
+        "share": 0.17708333333333334,
+        "shared_wells": 17,
+        "variants": 5000
+      },
+      "CD19_HUMAN_Klesmith_2019_FMC_singles": {
+        "share": 0.3854166666666667,
+        "shared_wells": 37,
+        "variants": 3269
+      },
+      "CP2C9_HUMAN_Amorosi_2021_abundance": {
+        "share": 0.3020833333333333,
+        "shared_wells": 29,
+        "variants": 5000
+      },
+      "CP2C9_HUMAN_Amorosi_2021_activity": {
+        "share": 0.3125,
+        "shared_wells": 30,
+        "variants": 5000
+      },
+      "DLG4_HUMAN_Faure_2021": {
+        "share": 0.4895833333333333,
+        "shared_wells": 47,
+        "variants": 5000
+      },
+      "DLG4_RAT_McLaughlin_2012": {
+        "share": 0.4791666666666667,
+        "shared_wells": 46,
+        "variants": 1576
+      },
+      "GCN4_YEAST_Staller_2018": {
+        "share": 0.3854166666666667,
+        "shared_wells": 37,
+        "variants": 2638
+      },
+      "GLPA_HUMAN_Elazar_2016": {
+        "share": 0.8333333333333334,
+        "shared_wells": 80,
+        "variants": 245
+      },
+      "GRB2_HUMAN_Faure_2021": {
+        "share": 0.5,
+        "shared_wells": 48,
+        "variants": 5000
+      },
+      "HEM3_HUMAN_Loggerenberg_2023": {
+        "share": 0.3020833333333333,
+        "shared_wells": 29,
+        "variants": 5000
+      },
+      "HMDH_HUMAN_Jiang_2019": {
+        "share": 0.22916666666666666,
+        "shared_wells": 22,
+        "variants": 5000
+      },
+      "IF1_ECOLI_Kelsic_2016": {
+        "share": 0.2708333333333333,
+        "shared_wells": 26,
+        "variants": 1367
+      },
+      "KKA2_KLEPN_Melnikov_2014": {
+        "share": 0.3333333333333333,
+        "shared_wells": 32,
+        "variants": 4270
+      },
+      "MK01_HUMAN_Brenan_2016": {
+        "share": 0.4270833333333333,
+        "shared_wells": 41,
+        "variants": 5000
+      },
+      "MTH3_HAEAE_RockahShmuel_2015": {
+        "share": 0.4166666666666667,
+        "shared_wells": 40,
+        "variants": 1777
+      },
+      "MTHR_HUMAN_Weile_2021": {
+        "share": 0.3020833333333333,
+        "shared_wells": 29,
+        "variants": 5000
+      },
+      "NRAM_I33A0_Jiang_2016": {
+        "share": 0.8645833333333334,
+        "shared_wells": 83,
+        "variants": 298
+      },
+      "NUSG_MYCTU_Tsuboyama_2023_2MI6": {
+        "share": 0.5104166666666666,
+        "shared_wells": 49,
+        "variants": 1380
+      },
+      "OTU7A_HUMAN_Tsuboyama_2023_2L2D": {
+        "share": 0.6354166666666666,
+        "shared_wells": 61,
+        "variants": 635
+      },
+      "POLG_DEN26_Suphatrakul_2023": {
+        "share": 0.5520833333333334,
+        "shared_wells": 53,
+        "variants": 5000
+      },
+      "PRKN_HUMAN_Clausen_2023": {
+        "share": 0.2604166666666667,
+        "shared_wells": 25,
+        "variants": 5000
+      },
+      "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR": {
+        "share": 0.28125,
+        "shared_wells": 27,
+        "variants": 3344
+      },
+      "Q53Z42_HUMAN_McShan_2019_expression": {
+        "share": 0.40625,
+        "shared_wells": 39,
+        "variants": 3344
+      },
+      "Q837P4_ENTFA_Meier_2023": {
+        "share": 0.7291666666666666,
+        "shared_wells": 70,
+        "variants": 697
+      },
+      "RAF1_HUMAN_Zinkus-Boltz_2019": {
+        "share": 0.8125,
+        "shared_wells": 78,
+        "variants": 297
+      },
+      "RD23A_HUMAN_Tsuboyama_2023_1IFY": {
+        "share": 0.6979166666666666,
+        "shared_wells": 67,
+        "variants": 1019
+      },
+      "SPA_STAAU_Tsuboyama_2023_1LP1": {
+        "share": 0.2708333333333333,
+        "shared_wells": 26,
+        "variants": 2105
+      },
+      "SR43C_ARATH_Tsuboyama_2023_2N88": {
+        "share": 0.4375,
+        "shared_wells": 42,
+        "variants": 1583
+      },
+      "UBE4B_MOUSE_Starita_2013": {
+        "share": 0.6354166666666666,
+        "shared_wells": 61,
+        "variants": 899
+      },
+      "VILI_CHICK_Tsuboyama_2023_1YU5": {
+        "share": 0.5520833333333334,
+        "shared_wells": 53,
+        "variants": 2568
+      }
+    }
+  },
+  "question": "the ESM-2 extra costs 2.5 GB and a torch dependency and buys +0.0321 Spearman. This asks whether it changes the 96 wells a user actually buys, and at what depth any advantage appears",
+  "schema_version": "protein-audit-esm2-worth-it/1.0",
+  "spearman_gain": 0.0321,
+  "weights_gb": 2.5
+}

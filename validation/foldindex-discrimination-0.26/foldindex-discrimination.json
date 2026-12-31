@@ -1,0 +1,418 @@
+{
+  "assays_available": 38,
+  "assays_scored": 38,
+  "conclusion": "across 38 assays, delta FoldIndex orders fitness at +0.1538 mean Spearman against +0.1514 for the hydrophobicity delta already shipped, a difference of +0.0024 (95% [-0.0156, +0.0203]). It adds nothing the existing feature does not already carry, so the module stays evidence and the ranking is left alone.",
+  "delta_minus_hydrophobicity": {
+    "better_on": 22,
+    "distinguishable_from_zero": false,
+    "interval_95": [
+      -0.015607339349538793,
+      0.020336006497973343
+    ],
+    "mean_difference": 0.002392268186432256,
+    "of": 38
+  },
+  "delta_vs_hydrophobicity_correlation": 0.6846663729118471,
+  "foldindex_adds_signal": false,
+  "local_minus_burial_proxy": {
+    "better_on": 4,
+    "distinguishable_from_zero": true,
+    "interval_95": [
+      -0.3835717204201455,
+      -0.23807884834043244
+    ],
+    "mean_difference": -0.31442272696697243,
+    "of": 38
+  },
+  "mean_spearman": {
+    "burial_proxy": 0.28109566939621733,
+    "delta_fold_index": 0.15378258386752544,
+    "local_fold_index": -0.03332705757075512,
+    "mean_hydrophobicity_delta": 0.15139031568109318
+  },
+  "per_assay": [
+    {
+      "assay": "A0A2Z5U3Z0_9INFA_Doud_2016",
+      "burial_proxy": 0.36527471998051086,
+      "delta_fold_index": 0.13364428198352882,
+      "delta_vs_hydrophobicity": 0.6838964222355853,
+      "local_fold_index": -0.06227465305291813,
+      "mean_hydrophobicity_delta": 0.18471747152991058,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "A0A2Z5U3Z0_9INFA_Wu_2014",
+      "burial_proxy": 0.22821514049183872,
+      "delta_fold_index": 0.11016857732217952,
+      "delta_vs_hydrophobicity": 0.6128140873136442,
+      "local_fold_index": -0.06377827586930697,
+      "mean_hydrophobicity_delta": 0.11834483889063788,
+      "mismatched_against_parent": 0,
+      "variants": 2350
+    },
+    {
+      "assay": "ADRB2_HUMAN_Jones_2020",
+      "burial_proxy": 0.4260049261276158,
+      "delta_fold_index": 0.2108581332602297,
+      "delta_vs_hydrophobicity": 0.7017556478125584,
+      "local_fold_index": -0.28462691372219673,
+      "mean_hydrophobicity_delta": 0.19363582264227658,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "ANCSZ_Hobbs_2022",
+      "burial_proxy": 0.3139878055367534,
+      "delta_fold_index": 0.13826999233098475,
+      "delta_vs_hydrophobicity": 0.6893906582015711,
+      "local_fold_index": -0.03143792434044669,
+      "mean_hydrophobicity_delta": 0.06387576595897908,
+      "mismatched_against_parent": 0,
+      "variants": 4670
+    },
+    {
+      "assay": "C6KNH7_9INFA_Lee_2018",
+      "burial_proxy": 0.4301383660551427,
+      "delta_fold_index": 0.10635192507594259,
+      "delta_vs_hydrophobicity": 0.6841495657505469,
+      "local_fold_index": 0.14463445187273752,
+      "mean_hydrophobicity_delta": 0.13549796848947188,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "CALM1_HUMAN_Weile_2017",
+      "burial_proxy": 0.06614802687935624,
+      "delta_fold_index": 0.04051744151733025,
+      "delta_vs_hydrophobicity": 0.7157214921325912,
+      "local_fold_index": -0.012709218636307557,
+      "mean_hydrophobicity_delta": 0.053784459965522995,
+      "mismatched_against_parent": 0,
+      "variants": 1813
+    },
+    {
+      "assay": "CBPA2_HUMAN_Tsuboyama_2023_1O6X",
+      "burial_proxy": 0.3944070432572602,
+      "delta_fold_index": 0.4078978163204546,
+      "delta_vs_hydrophobicity": 0.7533438488986332,
+      "local_fold_index": -0.06293831020940802,
+      "mean_hydrophobicity_delta": 0.39219373326832035,
+      "mismatched_against_parent": 0,
+      "variants": 1357
+    },
+    {
+      "assay": "CBS_HUMAN_Sun_2020",
+      "burial_proxy": 0.23968443698821126,
+      "delta_fold_index": 0.0644958584288219,
+      "delta_vs_hydrophobicity": 0.7046589302885158,
+      "local_fold_index": 0.05760598504638551,
+      "mean_hydrophobicity_delta": 0.04434635925189539,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "CCR5_HUMAN_Gill_2023",
+      "burial_proxy": 0.26830865683253574,
+      "delta_fold_index": 0.10130271699744178,
+      "delta_vs_hydrophobicity": 0.6939310990737625,
+      "local_fold_index": -0.17645334996225823,
+      "mean_hydrophobicity_delta": 0.0918441116930076,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "CD19_HUMAN_Klesmith_2019_FMC_singles",
+      "burial_proxy": 0.1729297058126213,
+      "delta_fold_index": -0.03743050677219337,
+      "delta_vs_hydrophobicity": 0.6621739868030472,
+      "local_fold_index": 0.26669446283555315,
+      "mean_hydrophobicity_delta": -0.056593977846850385,
+      "mismatched_against_parent": 0,
+      "variants": 3269
+    },
+    {
+      "assay": "CP2C9_HUMAN_Amorosi_2021_abundance",
+      "burial_proxy": 0.29973456970447027,
+      "delta_fold_index": 0.1982436137264602,
+      "delta_vs_hydrophobicity": 0.7273759782385233,
+      "local_fold_index": -0.12909873834999105,
+      "mean_hydrophobicity_delta": 0.19396869024232707,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "CP2C9_HUMAN_Amorosi_2021_activity",
+      "burial_proxy": 0.3633031753973947,
+      "delta_fold_index": 0.1269855824800546,
+      "delta_vs_hydrophobicity": 0.7300528870139502,
+      "local_fold_index": -0.03169784967699554,
+      "mean_hydrophobicity_delta": 0.09306768369429755,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "DLG4_HUMAN_Faure_2021",
+      "burial_proxy": 0.31440211803441825,
+      "delta_fold_index": 0.15558477718794902,
+      "delta_vs_hydrophobicity": 0.750672046496783,
+      "local_fold_index": -0.1845157004953498,
+      "mean_hydrophobicity_delta": 0.09119474994983069,
+      "mismatched_against_parent": 0,
+      "variants": 915
+    },
+    {
+      "assay": "DLG4_RAT_McLaughlin_2012",
+      "burial_proxy": 0.30011956889139585,
+      "delta_fold_index": 0.21201808431252667,
+      "delta_vs_hydrophobicity": 0.7451984402281854,
+      "local_fold_index": -0.004072887777706275,
+      "mean_hydrophobicity_delta": 0.19887476230377088,
+      "mismatched_against_parent": 0,
+      "variants": 1576
+    },
+    {
+      "assay": "GCN4_YEAST_Staller_2018",
+      "burial_proxy": -0.2165430005406338,
+      "delta_fold_index": 0.24289536630035952,
+      "delta_vs_hydrophobicity": 0.49832495341626676,
+      "local_fold_index": 0.07514652876346398,
+      "mean_hydrophobicity_delta": 0.15498260496951669,
+      "mismatched_against_parent": 0,
+      "variants": 33
+    },
+    {
+      "assay": "GLPA_HUMAN_Elazar_2016",
+      "burial_proxy": -0.16454215013482762,
+      "delta_fold_index": 0.3978318960605503,
+      "delta_vs_hydrophobicity": 0.6976509686444609,
+      "local_fold_index": -0.11613525807002112,
+      "mean_hydrophobicity_delta": 0.3207704959376406,
+      "mismatched_against_parent": 0,
+      "variants": 245
+    },
+    {
+      "assay": "GRB2_HUMAN_Faure_2021",
+      "burial_proxy": 0.2901452784309537,
+      "delta_fold_index": 0.17377673947927205,
+      "delta_vs_hydrophobicity": 0.6191591661963479,
+      "local_fold_index": -0.026762723821018353,
+      "mean_hydrophobicity_delta": 0.0895141117249807,
+      "mismatched_against_parent": 0,
+      "variants": 107
+    },
+    {
+      "assay": "HEM3_HUMAN_Loggerenberg_2023",
+      "burial_proxy": 0.31556976599733216,
+      "delta_fold_index": 0.13996824092270027,
+      "delta_vs_hydrophobicity": 0.7257295275575747,
+      "local_fold_index": -0.038326074061366414,
+      "mean_hydrophobicity_delta": 0.10154152292765978,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "HMDH_HUMAN_Jiang_2019",
+      "burial_proxy": 0.38055612867936905,
+      "delta_fold_index": 0.04394051596477616,
+      "delta_vs_hydrophobicity": 0.7009652063705412,
+      "local_fold_index": 0.08110404309538888,
+      "mean_hydrophobicity_delta": 0.04342418293175542,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "IF1_ECOLI_Kelsic_2016",
+      "burial_proxy": 0.10916564367380348,
+      "delta_fold_index": 0.08564556917247931,
+      "delta_vs_hydrophobicity": 0.7108970604641582,
+      "local_fold_index": 0.07191303586954317,
+      "mean_hydrophobicity_delta": 0.11775929855910088,
+      "mismatched_against_parent": 0,
+      "variants": 1367
+    },
+    {
+      "assay": "KKA2_KLEPN_Melnikov_2014",
+      "burial_proxy": 0.5181038801453698,
+      "delta_fold_index": 0.1549768012251698,
+      "delta_vs_hydrophobicity": 0.7219272552180147,
+      "local_fold_index": -0.11776801870538185,
+      "mean_hydrophobicity_delta": 0.11768288610309728,
+      "mismatched_against_parent": 0,
+      "variants": 4270
+    },
+    {
+      "assay": "MK01_HUMAN_Brenan_2016",
+      "burial_proxy": 0.18189783378684216,
+      "delta_fold_index": 0.054701119089070195,
+      "delta_vs_hydrophobicity": 0.7080046672334649,
+      "local_fold_index": -0.13701785263205823,
+      "mean_hydrophobicity_delta": 0.03386948079662908,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "MTH3_HAEAE_RockahShmuel_2015",
+      "burial_proxy": 0.415626006885283,
+      "delta_fold_index": 0.07814516494966779,
+      "delta_vs_hydrophobicity": 0.6092156815873442,
+      "local_fold_index": 0.07313620995295432,
+      "mean_hydrophobicity_delta": 0.047336806951977964,
+      "mismatched_against_parent": 0,
+      "variants": 1777
+    },
+    {
+      "assay": "MTHR_HUMAN_Weile_2021",
+      "burial_proxy": 0.18717952912069918,
+      "delta_fold_index": 0.17352464510894144,
+      "delta_vs_hydrophobicity": 0.6941367611742868,
+      "local_fold_index": -0.1292574419414558,
+      "mean_hydrophobicity_delta": 0.1430347376731197,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "NRAM_I33A0_Jiang_2016",
+      "burial_proxy": 0.458224726190487,
+      "delta_fold_index": 0.09454200242847653,
+      "delta_vs_hydrophobicity": 0.5229218761402032,
+      "local_fold_index": 0.07107647880188621,
+      "mean_hydrophobicity_delta": 0.0023809428170704578,
+      "mismatched_against_parent": 0,
+      "variants": 298
+    },
+    {
+      "assay": "NUSG_MYCTU_Tsuboyama_2023_2MI6",
+      "burial_proxy": 0.31691208624682765,
+      "delta_fold_index": 0.413620563631645,
+      "delta_vs_hydrophobicity": 0.7177050540060913,
+      "local_fold_index": 0.02143705950117917,
+      "mean_hydrophobicity_delta": 0.4546799738468465,
+      "mismatched_against_parent": 0,
+      "variants": 1019
+    },
+    {
+      "assay": "OTU7A_HUMAN_Tsuboyama_2023_2L2D",
+      "burial_proxy": 0.3746120395002959,
+      "delta_fold_index": 0.2892905894992665,
+      "delta_vs_hydrophobicity": 0.700783218779787,
+      "local_fold_index": -0.06142020070424178,
+      "mean_hydrophobicity_delta": 0.37091111194235254,
+      "mismatched_against_parent": 0,
+      "variants": 635
+    },
+    {
+      "assay": "POLG_DEN26_Suphatrakul_2023",
+      "burial_proxy": 0.3895386804893018,
+      "delta_fold_index": 0.1465749705428212,
+      "delta_vs_hydrophobicity": 0.6810476914826884,
+      "local_fold_index": -0.0467063514761241,
+      "mean_hydrophobicity_delta": 0.1387164439985917,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "PRKN_HUMAN_Clausen_2023",
+      "burial_proxy": 0.5175698806003413,
+      "delta_fold_index": 0.23163772615520084,
+      "delta_vs_hydrophobicity": 0.6615670319915226,
+      "local_fold_index": -0.2044623212356563,
+      "mean_hydrophobicity_delta": 0.09495359329876887,
+      "mismatched_against_parent": 0,
+      "variants": 5000
+    },
+    {
+      "assay": "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR",
+      "burial_proxy": 0.14584878306272658,
+      "delta_fold_index": 0.07248640241417291,
+      "delta_vs_hydrophobicity": 0.644211843397511,
+      "local_fold_index": -0.2009461014180431,
+      "mean_hydrophobicity_delta": 0.09517870194436927,
+      "mismatched_against_parent": 0,
+      "variants": 3344
+    },
+    {
+      "assay": "Q53Z42_HUMAN_McShan_2019_expression",
+      "burial_proxy": 0.29940586063952723,
+      "delta_fold_index": 0.09633922929158147,
+      "delta_vs_hydrophobicity": 0.644211843397511,
+      "local_fold_index": -0.12994685345641935,
+      "mean_hydrophobicity_delta": 0.16518037529398896,
+      "mismatched_against_parent": 0,
+      "variants": 3344
+    },
+    {
+      "assay": "Q837P4_ENTFA_Meier_2023",
+      "burial_proxy": -0.08837183143900341,
+      "delta_fold_index": -0.18864121831057454,
+      "delta_vs_hydrophobicity": 0.712564769095558,
+      "local_fold_index": 0.2310416844910577,
+      "mean_hydrophobicity_delta": -0.09869907070728516,
+      "mismatched_against_parent": 0,
+      "variants": 697
+    },
+    {
+      "assay": "RAF1_HUMAN_Zinkus-Boltz_2019",
+      "burial_proxy": 0.12314617224355345,
+      "delta_fold_index": 0.11704813292429395,
+      "delta_vs_hydrophobicity": 0.6549038053169116,
+      "local_fold_index": 0.03961872576561439,
+      "mean_hydrophobicity_delta": 0.20873495660407196,
+      "mismatched_against_parent": 0,
+      "variants": 297
+    },
+    {
+      "assay": "RD23A_HUMAN_Tsuboyama_2023_1IFY",
+      "burial_proxy": 0.4056946475938433,
+      "delta_fold_index": 0.3747132491540535,
+      "delta_vs_hydrophobicity": 0.6819186051337391,
+      "local_fold_index": 0.03408166330734251,
+      "mean_hydrophobicity_delta": 0.49133935784464616,
+      "mismatched_against_parent": 0,
+      "variants": 798
+    },
+    {
+      "assay": "SPA_STAAU_Tsuboyama_2023_1LP1",
+      "burial_proxy": 0.48719768070453384,
+      "delta_fold_index": 0.2857225810346456,
+      "delta_vs_hydrophobicity": 0.7346515035486295,
+      "local_fold_index": 0.028405811674033582,
+      "mean_hydrophobicity_delta": 0.34187001162964964,
+      "mismatched_against_parent": 0,
+      "variants": 1035
+    },
+    {
+      "assay": "SR43C_ARATH_Tsuboyama_2023_2N88",
+      "burial_proxy": 0.43944798350458064,
+      "delta_fold_index": 0.2706119349824284,
+      "delta_vs_hydrophobicity": 0.7026981613003771,
+      "local_fold_index": -0.09377880583378795,
+      "mean_hydrophobicity_delta": 0.35566364247255783,
+      "mismatched_against_parent": 0,
+      "variants": 889
+    },
+    {
+      "assay": "UBE4B_MOUSE_Starita_2013",
+      "burial_proxy": 0.16057403381637902,
+      "delta_fold_index": -0.029720663695312555,
+      "delta_vs_hydrophobicity": 0.7001583381108801,
+      "local_fold_index": -0.08701356156629521,
+      "mean_hydrophobicity_delta": 0.0028868491435107457,
+      "mismatched_against_parent": 0,
+      "variants": 899
+    },
+    {
+      "assay": "VILI_CHICK_Tsuboyama_2023_1YU5",
+      "burial_proxy": 0.4520175178691463,
+      "delta_fold_index": 0.15519833446856954,
+      "delta_vs_hydrophobicity": 0.7168320905984231,
+      "local_fold_index": -0.02917894165108002,
+      "mean_hydrophobicity_delta": 0.1603665371435248,
+      "mismatched_against_parent": 0,
+      "variants": 1202
+    }
+  ],
+  "question": "FoldIndex is a linear combination of mean hydrophobicity and absolute net charge, and this package already computes a hydrophobicity delta and a charge delta for every variant. This asks whether it adds anything to the ranking or is only evidence",
+  "schema_version": "protein-audit-foldindex-discrimination/1.0",
+  "window": 51
+}

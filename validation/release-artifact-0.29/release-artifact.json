@@ -1,0 +1,28 @@
+{
+  "artifact_hashes": [
+    {
+      "bytes": 2411894,
+      "file": "protein_audit-0.29.0-py3-none-any.whl",
+      "sha256": "03ec85312442b7a58eedb6afef0a84741d937f96ae65709abee60a4249df4259"
+    },
+    {
+      "bytes": 2411894,
+      "file": "protein_audit-0.29.0-py3-none-any.whl",
+      "sha256": "0bedc952cfeb7c75ce84de4fde94a4bbc654681a8de970d74fffbff1c2501b45"
+    },
+    {
+      "bytes": 2411894,
+      "file": "protein_audit-0.29.0-py3-none-any.whl",
+      "sha256": "2195fb52287041cd8f46fb9a21c5317fa22a65fb0f35d090ba4dfcbee2894b1e"
+    }
+  ],
+  "content_digest": {
+    "builds_compared": 3,
+    "definition": "SHA-256 over each member name and the SHA-256 of its contents, in sorted name order",
+    "stable_across_builds": true,
+    "value": "ae1db375b1882cbe37d15aaadbc438a973debae929f1c734d46ca72c7aa57ad2"
+  },
+  "finding": "a wheel's own SHA-256 is not reproducible: a zip stores modification times, so two builds of identical source differ as files while every member is byte-identical. Every release record in this project quotes such a hash, and none of them can be checked by anyone",
+  "how_to_read_them": "check the content digest; it is a function of the source. The artifact hash identifies one distributed file and will not match a rebuild, which is a property of zip archives rather than a fault",
+  "schema_version": "protein-audit-release-artifact/1.0"
+}

@@ -1,0 +1,259 @@
+{
+  "candidates": {
+    "A_package": "stabilizing_score_0_to_1",
+    "B_ddgun": "DDGun-seq",
+    "C_blend": "equal-weight mean of tie-aware normalised ranks, per campaign"
+  },
+  "comparisons_computed": 12,
+  "deciding_comparison": {
+    "contrast": "blend_minus_ddgun",
+    "metric": "enrichment_over_chance",
+    "result": {
+      "campaigns": 27,
+      "distinguishable_from_zero": false,
+      "interval_95": [
+        -0.1111111111111111,
+        0.02432266009852217
+      ],
+      "mean": -0.03748555616371708,
+      "parents": 17,
+      "resolution": 0.06771688560481663
+    },
+    "scope": "fireprotdb_held_min10"
+  },
+  "decision": "do not change the ranking: the pre-registered conditions are not met",
+  "preregistration": "validation/blend-preregistration-0.28/PREREGISTRATION.md",
+  "replication_check": {
+    "result": {
+      "campaigns": 7,
+      "distinguishable_from_zero": false,
+      "interval_95": [
+        -0.16211484593837536,
+        0.07829670329670331
+      ],
+      "mean": -0.03724951519069165,
+      "parents": 7,
+      "resolution": 0.12020577461753934
+    },
+    "scope": "s669_clean"
+  },
+  "rule": {
+    "one_primary_interval_clear_and_positive": false,
+    "ship_the_blend": false,
+    "two_replication_positive_in_sign": false
+  },
+  "schema_version": "protein-audit-blend-decision/1.0",
+  "scopes": {
+    "fireprotdb_held_min10": {
+      "arms": {
+        "blend": {
+          "auc": 0.7044169117750189,
+          "enrichment_over_chance": 0.06716303855785087
+        },
+        "ddgun": {
+          "auc": 0.7348821278585711,
+          "enrichment_over_chance": 0.10464859472156794
+        },
+        "package": {
+          "auc": 0.6526027105352702,
+          "enrichment_over_chance": 0.06367979340793904
+        }
+      },
+      "base_rate": 0.22327429218542982,
+      "campaigns": 27,
+      "contrasts": {
+        "blend_minus_ddgun": {
+          "auc_over_chance": {
+            "campaigns": 27,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.08903890330614471,
+              0.02250732043694101
+            ],
+            "mean": -0.030465216083552266,
+            "parents": 17,
+            "resolution": 0.05577311187154286
+          },
+          "enrichment_over_chance": {
+            "campaigns": 27,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.1111111111111111,
+              0.02432266009852217
+            ],
+            "mean": -0.03748555616371708,
+            "parents": 17,
+            "resolution": 0.06771688560481663
+          }
+        },
+        "blend_minus_package": {
+          "auc_over_chance": {
+            "campaigns": 27,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.006833319810269032,
+              0.11088142061755235
+            ],
+            "mean": 0.0518142012397487,
+            "parents": 17,
+            "resolution": 0.058857370213910694
+          },
+          "enrichment_over_chance": {
+            "campaigns": 27,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.04374999999999999,
+              0.04371428571428572
+            ],
+            "mean": 0.003483245149911819,
+            "parents": 17,
+            "resolution": 0.04373214285714286
+          }
+        }
+      },
+      "parents": 17,
+      "variants": 1527
+    },
+    "fireprotdb_held_min20": {
+      "arms": {
+        "blend": {
+          "auc": 0.7526924584370512,
+          "enrichment_over_chance": 0.07307421349664037
+        },
+        "ddgun": {
+          "auc": 0.8052298325874304,
+          "enrichment_over_chance": 0.08499265903577555
+        },
+        "package": {
+          "auc": 0.6566564259350333,
+          "enrichment_over_chance": 0.0279154833379102
+        }
+      },
+      "base_rate": 0.07193520406348713,
+      "campaigns": 15,
+      "contrasts": {
+        "blend_minus_ddgun": {
+          "auc_over_chance": {
+            "campaigns": 15,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.12045721224100549,
+              0.0015719081509406269
+            ],
+            "mean": -0.05253737415037928,
+            "parents": 12,
+            "resolution": 0.06101456019597306
+          },
+          "enrichment_over_chance": {
+            "campaigns": 15,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.04761904761904762,
+              0.022420108627005213
+            ],
+            "mean": -0.011918445539135186,
+            "parents": 12,
+            "resolution": 0.03501957812302642
+          }
+        },
+        "blend_minus_package": {
+          "auc_over_chance": {
+            "campaigns": 15,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.04064392336594094,
+              0.15989851927130427
+            ],
+            "mean": 0.09603603250201792,
+            "parents": 12,
+            "resolution": 0.059627297952681665
+          },
+          "enrichment_over_chance": {
+            "campaigns": 15,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              0.0,
+              0.09761904761904762
+            ],
+            "mean": 0.04515873015873016,
+            "parents": 12,
+            "resolution": 0.04880952380952381
+          }
+        }
+      },
+      "parents": 12,
+      "variants": 1356
+    },
+    "s669_clean": {
+      "arms": {
+        "blend": {
+          "auc": 0.7245620388397868,
+          "enrichment_over_chance": 0.1375117935807429
+        },
+        "ddgun": {
+          "auc": 0.7938663144902727,
+          "enrichment_over_chance": 0.17476130877143456
+        },
+        "package": {
+          "auc": 0.5710159678459267,
+          "enrichment_over_chance": 0.03158095970873256
+        }
+      },
+      "base_rate": 0.2046827765550037,
+      "campaigns": 7,
+      "contrasts": {
+        "blend_minus_ddgun": {
+          "auc_over_chance": {
+            "campaigns": 7,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              -0.12480449657869015,
+              -0.01640613692285423
+            ],
+            "mean": -0.06930427565048605,
+            "parents": 7,
+            "resolution": 0.05419917982791796
+          },
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.16211484593837536,
+              0.07829670329670331
+            ],
+            "mean": -0.03724951519069165,
+            "parents": 7,
+            "resolution": 0.12020577461753934
+          }
+        },
+        "blend_minus_package": {
+          "auc_over_chance": {
+            "campaigns": 7,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.04514308125446471,
+              0.2657415165479682
+            ],
+            "mean": 0.15354607099386,
+            "parents": 7,
+            "resolution": 0.11029921764675174
+          },
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.014355742296918769,
+              0.20590928679163972
+            ],
+            "mean": 0.10593083387201034,
+            "parents": 7,
+            "resolution": 0.09577677224736048
+          }
+        }
+      },
+      "parents": 7,
+      "variants": 254
+    }
+  },
+  "seed": 20260904
+}

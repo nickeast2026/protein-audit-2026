@@ -1,0 +1,327 @@
+{
+  "claim_limit": "held sequence-similarity components reduce obvious family leakage but do not prove remote-homology separation; AlphaFold parent backbones are assumed fixed for mutations",
+  "heads": {
+    "activity": {
+      "assay_auc_wins_over_sequence": 5,
+      "identical_split_sequence_only_ablation": {
+        "assay_count": 5,
+        "average_precision": 0.6579257282914962,
+        "balanced_accuracy_at_0_5": 0.6182882001822084,
+        "brier_score": 0.2293348738097373,
+        "brier_skill_vs_prevalence": 0.0815247148772702,
+        "defined_assay_auc_count": 5,
+        "median_assay_roc_auc": 0.6453984,
+        "median_first_96_positive_uplift": 0.27083333333333337,
+        "plate_eligible_assay_count": 5,
+        "positive_fraction": 0.5175826878150744,
+        "prevalence_only_brier_score": 0.24969084908919764,
+        "roc_auc": 0.6655592639688975,
+        "rows": 16266
+      },
+      "plate_uplift_wins_over_sequence": 3,
+      "release_gates": {
+        "calibrated_probability_beats_prevalence_brier": true,
+        "rank_score_release_gate_passed": false
+      },
+      "structure_minus_sequence_auc": 0.0540971525853009,
+      "test_rows": 16266,
+      "training_rows": 73477,
+      "untouched_test_similarity_component_split": {
+        "assay_count": 5,
+        "average_precision": 0.6952720659532604,
+        "balanced_accuracy_at_0_5": 0.6597172376747462,
+        "brier_score": 0.21711728895106774,
+        "brier_skill_vs_prevalence": 0.13045556237623102,
+        "defined_assay_auc_count": 5,
+        "median_assay_roc_auc": 0.70636896,
+        "median_first_96_positive_uplift": 0.17708333333333337,
+        "plate_eligible_assay_count": 5,
+        "positive_fraction": 0.5175826878150744,
+        "prevalence_only_brier_score": 0.24969084908919764,
+        "roc_auc": 0.7196564165541984,
+        "rows": 16266
+      },
+      "validation_rows": 36910,
+      "validation_similarity_component_split": {
+        "average_precision": 0.7282876275290124,
+        "balanced_accuracy_at_0_5": 0.6650959197725024,
+        "brier_score": 0.2105467179787754,
+        "brier_skill_vs_prevalence": 0.15374218969137143,
+        "positive_fraction": 0.5346789487943646,
+        "prevalence_only_brier_score": 0.24879737051051784,
+        "roc_auc": 0.7227955608316747,
+        "rows": 36910
+      }
+    },
+    "binding": {
+      "assay_auc_wins_over_sequence": 5,
+      "identical_split_sequence_only_ablation": {
+        "assay_count": 6,
+        "average_precision": 0.5208158304537259,
+        "balanced_accuracy_at_0_5": 0.5232017166497052,
+        "brier_score": 0.28737611947387504,
+        "brier_skill_vs_prevalence": -0.15151845151379706,
+        "defined_assay_auc_count": 6,
+        "median_assay_roc_auc": 0.5740593023075382,
+        "median_first_96_positive_uplift": 0.08333333333333337,
+        "plate_eligible_assay_count": 6,
+        "positive_fraction": 0.47908964325154846,
+        "prevalence_only_brier_score": 0.2495627569806525,
+        "roc_auc": 0.5420499067900528,
+        "rows": 20827
+      },
+      "plate_uplift_wins_over_sequence": 3,
+      "release_gates": {
+        "calibrated_probability_beats_prevalence_brier": true,
+        "rank_score_release_gate_passed": true
+      },
+      "structure_minus_sequence_auc": 0.04974654720613947,
+      "test_rows": 20827,
+      "training_rows": 16195,
+      "untouched_test_similarity_component_split": {
+        "assay_count": 6,
+        "average_precision": 0.535130462857994,
+        "balanced_accuracy_at_0_5": 0.5698568050743991,
+        "brier_score": 0.24385249744207477,
+        "brier_skill_vs_prevalence": 0.022881056483201268,
+        "defined_assay_auc_count": 6,
+        "median_assay_roc_auc": 0.6259960412483745,
+        "median_first_96_positive_uplift": 0.13531457737118263,
+        "plate_eligible_assay_count": 6,
+        "positive_fraction": 0.47908964325154846,
+        "prevalence_only_brier_score": 0.2495627569806525,
+        "roc_auc": 0.5917964539961923,
+        "rows": 20827
+      },
+      "validation_rows": 10000,
+      "validation_similarity_component_split": {
+        "average_precision": 0.5892619374562427,
+        "balanced_accuracy_at_0_5": 0.5458000000000001,
+        "brier_score": 0.24393019835027616,
+        "brier_skill_vs_prevalence": 0.024279206598895375,
+        "positive_fraction": 0.5,
+        "prevalence_only_brier_score": 0.25,
+        "roc_auc": 0.58779072,
+        "rows": 10000
+      }
+    },
+    "expression": {
+      "assay_auc_wins_over_sequence": 3,
+      "identical_split_sequence_only_ablation": {
+        "assay_count": 4,
+        "average_precision": 0.6466433727837614,
+        "balanced_accuracy_at_0_5": 0.6223889161340856,
+        "brier_score": 0.22965831993311583,
+        "brier_skill_vs_prevalence": 0.08136452641817382,
+        "defined_assay_auc_count": 4,
+        "median_assay_roc_auc": 0.6726243753846153,
+        "median_first_96_positive_uplift": 0.2397130203756144,
+        "plate_eligible_assay_count": 4,
+        "positive_fraction": 0.4992273162116418,
+        "prevalence_only_brier_score": 0.24999940295976317,
+        "roc_auc": 0.6672730407719074,
+        "rows": 13589
+      },
+      "plate_uplift_wins_over_sequence": 2,
+      "release_gates": {
+        "calibrated_probability_beats_prevalence_brier": true,
+        "rank_score_release_gate_passed": true
+      },
+      "structure_minus_sequence_auc": 0.06562214069843209,
+      "test_rows": 13589,
+      "training_rows": 39563,
+      "untouched_test_similarity_component_split": {
+        "assay_count": 4,
+        "average_precision": 0.7386810377878625,
+        "balanced_accuracy_at_0_5": 0.6554255138944727,
+        "brier_score": 0.21439743280065734,
+        "brier_skill_vs_prevalence": 0.14240822073017456,
+        "defined_assay_auc_count": 4,
+        "median_assay_roc_auc": 0.7354479197821557,
+        "median_first_96_positive_uplift": 0.30774023125996813,
+        "plate_eligible_assay_count": 4,
+        "positive_fraction": 0.4992273162116418,
+        "prevalence_only_brier_score": 0.24999940295976317,
+        "roc_auc": 0.7328951814703395,
+        "rows": 13589
+      },
+      "validation_rows": 5000,
+      "validation_similarity_component_split": {
+        "average_precision": 0.6162221362364098,
+        "balanced_accuracy_at_0_5": 0.6062000000000001,
+        "brier_score": 0.23190952846626064,
+        "brier_skill_vs_prevalence": 0.07236188613495742,
+        "positive_fraction": 0.5,
+        "prevalence_only_brier_score": 0.25,
+        "roc_auc": 0.64599768,
+        "rows": 5000
+      }
+    },
+    "global": {
+      "assay_auc_wins_over_sequence": 33,
+      "identical_split_sequence_only_ablation": {
+        "assay_count": 38,
+        "average_precision": 0.6531473680182608,
+        "balanced_accuracy_at_0_5": 0.622679570455617,
+        "brier_score": 0.22950002994262453,
+        "brier_skill_vs_prevalence": 0.08198748778812026,
+        "defined_assay_auc_count": 38,
+        "median_assay_roc_auc": 0.6846003016949153,
+        "median_first_96_positive_uplift": 0.2552083333333333,
+        "plate_eligible_assay_count": 38,
+        "positive_fraction": 0.5018370633828809,
+        "prevalence_only_brier_score": 0.24999662519812726,
+        "roc_auc": 0.6675526010478514,
+        "rows": 119212
+      },
+      "plate_uplift_wins_over_sequence": 25,
+      "release_gates": {
+        "calibrated_probability_beats_prevalence_brier": true,
+        "rank_score_release_gate_passed": true
+      },
+      "structure_minus_sequence_auc": 0.0592984954496556,
+      "test_rows": 119212,
+      "training_rows": 384373,
+      "untouched_test_similarity_component_split": {
+        "assay_count": 38,
+        "average_precision": 0.7078047468605915,
+        "balanced_accuracy_at_0_5": 0.6679389822011541,
+        "brier_score": 0.2112605696743761,
+        "brier_skill_vs_prevalence": 0.15494631374744394,
+        "defined_assay_auc_count": 38,
+        "median_assay_roc_auc": 0.74994892,
+        "median_first_96_positive_uplift": 0.2864583333333333,
+        "plate_eligible_assay_count": 38,
+        "positive_fraction": 0.5018370633828809,
+        "prevalence_only_brier_score": 0.24999662519812726,
+        "roc_auc": 0.726851096497507,
+        "rows": 119212
+      },
+      "validation_rows": 98170,
+      "validation_similarity_component_split": {
+        "average_precision": 0.714581081156478,
+        "balanced_accuracy_at_0_5": 0.6804803655554914,
+        "brier_score": 0.2050740424298773,
+        "brier_skill_vs_prevalence": 0.17905399339146433,
+        "positive_fraction": 0.5140674340429866,
+        "prevalence_only_brier_score": 0.2498021072994462,
+        "roc_auc": 0.7406267889823943,
+        "rows": 98170
+      }
+    },
+    "organismal_fitness": {
+      "assay_auc_wins_over_sequence": 15,
+      "identical_split_sequence_only_ablation": {
+        "assay_count": 16,
+        "average_precision": 0.6280314086553695,
+        "balanced_accuracy_at_0_5": 0.6076411221008505,
+        "brier_score": 0.23722964840590718,
+        "brier_skill_vs_prevalence": 0.0497500367706043,
+        "defined_assay_auc_count": 16,
+        "median_assay_roc_auc": 0.669375234648526,
+        "median_first_96_positive_uplift": 0.21354166666666669,
+        "plate_eligible_assay_count": 16,
+        "positive_fraction": 0.5187154551178899,
+        "prevalence_only_brier_score": 0.24964973173973026,
+        "roc_auc": 0.6404191176280281,
+        "rows": 57172
+      },
+      "plate_uplift_wins_over_sequence": 11,
+      "release_gates": {
+        "calibrated_probability_beats_prevalence_brier": true,
+        "rank_score_release_gate_passed": true
+      },
+      "structure_minus_sequence_auc": 0.07175552675475994,
+      "test_rows": 57172,
+      "training_rows": 161212,
+      "untouched_test_similarity_component_split": {
+        "assay_count": 16,
+        "average_precision": 0.6976937699655791,
+        "balanced_accuracy_at_0_5": 0.6559357764154229,
+        "brier_score": 0.21602492954946928,
+        "brier_skill_vs_prevalence": 0.1346879163696285,
+        "defined_assay_auc_count": 16,
+        "median_assay_roc_auc": 0.7302958218741512,
+        "median_first_96_positive_uplift": 0.2760416666666667,
+        "plate_eligible_assay_count": 16,
+        "positive_fraction": 0.5187154551178899,
+        "prevalence_only_brier_score": 0.24964973173973026,
+        "roc_auc": 0.712174644382788,
+        "rows": 57172
+      },
+      "validation_rows": 30372,
+      "validation_similarity_component_split": {
+        "average_precision": 0.7433877252893926,
+        "balanced_accuracy_at_0_5": 0.6779991941609611,
+        "brier_score": 0.20238754409467216,
+        "brier_skill_vs_prevalence": 0.17957975123534053,
+        "positive_fraction": 0.5575530093507177,
+        "prevalence_only_brier_score": 0.2466876511146762,
+        "roc_auc": 0.7404277017417524,
+        "rows": 30372
+      }
+    },
+    "stability": {
+      "assay_auc_wins_over_sequence": 7,
+      "identical_split_sequence_only_ablation": {
+        "assay_count": 7,
+        "average_precision": 0.7864266240760516,
+        "balanced_accuracy_at_0_5": 0.7507788236508594,
+        "brier_score": 0.16826690796163563,
+        "brier_skill_vs_prevalence": 0.3168177632454232,
+        "defined_assay_auc_count": 7,
+        "median_assay_roc_auc": 0.7904310344827585,
+        "median_first_96_positive_uplift": 0.449805222152032,
+        "plate_eligible_assay_count": 7,
+        "positive_fraction": 0.43916182426483535,
+        "prevalence_only_brier_score": 0.2462987163732172,
+        "roc_auc": 0.8353902427049409,
+        "rows": 11358
+      },
+      "plate_uplift_wins_over_sequence": 4,
+      "release_gates": {
+        "calibrated_probability_beats_prevalence_brier": true,
+        "rank_score_release_gate_passed": true
+      },
+      "structure_minus_sequence_auc": 0.034998674998961365,
+      "test_rows": 11358,
+      "training_rows": 93926,
+      "untouched_test_similarity_component_split": {
+        "assay_count": 7,
+        "average_precision": 0.8440633647329965,
+        "balanced_accuracy_at_0_5": 0.7837703109125953,
+        "brier_score": 0.14647975967337057,
+        "brier_skill_vs_prevalence": 0.40527599237906975,
+        "defined_assay_auc_count": 7,
+        "median_assay_roc_auc": 0.8708678160919539,
+        "median_first_96_positive_uplift": 0.49409639746635,
+        "plate_eligible_assay_count": 7,
+        "positive_fraction": 0.43916182426483535,
+        "prevalence_only_brier_score": 0.2462987163732172,
+        "roc_auc": 0.8703889177039023,
+        "rows": 11358
+      },
+      "validation_rows": 15888,
+      "validation_similarity_component_split": {
+        "average_precision": 0.7897919362905874,
+        "balanced_accuracy_at_0_5": 0.7802438704421015,
+        "brier_score": 0.14857921948329736,
+        "brier_skill_vs_prevalence": 0.3789894895140882,
+        "positive_fraction": 0.3963368580060423,
+        "prevalence_only_brier_score": 0.23925395299194058,
+        "roc_auc": 0.8538752195211331,
+        "rows": 15888
+      }
+    }
+  },
+  "model_bytes": 364098,
+  "model_release_gate_passed": true,
+  "sampled_rows": {
+    "test": 119212,
+    "train": 384373,
+    "valid": 98170
+  },
+  "structure_count": 187,
+  "structure_failure_count": 0,
+  "structure_failures": {}
+}

@@ -1,0 +1,866 @@
+{
+  "corpus": {
+    "citation": "Pancotti et al., Briefings in Bioinformatics 2022, doi:10.1093/bib/bbab555",
+    "dataset": "S669",
+    "obtained_from": "data_all/testing/s669_clean_dir.csv in Kuhlman-Lab/ThermoMPNN (MIT), committed with this record",
+    "rows": 669
+  },
+  "differences_from_the_fireprotdb_benchmark": {
+    "campaign_unit": "one structure, not one (parent, publication); S669 carries no citation column",
+    "label": "stabilising is measured DDG above +0.5, the same magnitude as the FireProtDB benchmark under the opposite sign convention",
+    "leakage_control": "exclusion of structures belonging to a FireProtDB parent in this package's train or valid split, rather than a reproduced split",
+    "statistics": "imported from the FireProtDB benchmark, not reimplemented"
+  },
+  "leakage": {
+    "definition": "a S669 chain whose PDB entry belongs to a FireProtDB parent in this package's train or valid split is 'trained'; one belonging only to a held parent is 'held_only'; otherwise 'clean'",
+    "note": "this package's heads may only be read on 'clean'. DDGun is untrained and is read everywhere",
+    "variants": {
+      "clean": 501,
+      "held_only": 51,
+      "trained": 117
+    }
+  },
+  "minimum_variants_per_campaign": 10,
+  "question": "does the campaign-regime finding - DDGun beats this package - replicate on a corpus other than the one it came from",
+  "schema_version": "protein-audit-s669-replication/1.0",
+  "scopes": {
+    "all": {
+      "arms": {
+        "blosum62": {
+          "auc": {
+            "campaigns": 9,
+            "mean": 0.49428949870402467,
+            "median": 0.52
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.11199034452490676,
+              0.10697247006787157
+            ],
+            "mean": -0.005710501295975372,
+            "parents": 9,
+            "resolution": 0.10948140729638917
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 9,
+            "mean": 0.04751784481983808,
+            "median": 0.04251700680272109
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.0325372363735535,
+              0.13970233660242998
+            ],
+            "mean": 0.04751784481983808,
+            "parents": 9,
+            "resolution": 0.08611978648799173
+          },
+          "precision_at_top": {
+            "campaigns": 9,
+            "mean": 0.21716823481529363,
+            "median": 0.11904761904761904
+          }
+        },
+        "ddgun_seq": {
+          "auc": {
+            "campaigns": 9,
+            "mean": 0.7636647298643164,
+            "median": 0.7959183673469388
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.15897508384259537,
+              0.36309234575698607
+            ],
+            "mean": 0.26366472986431644,
+            "parents": 9,
+            "resolution": 0.10205863095719535
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 9,
+            "mean": 0.1506050626129382,
+            "median": 0.08823529411764705
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.06448094742252984,
+              0.25520153333452567
+            ],
+            "mean": 0.1506050626129382,
+            "parents": 9,
+            "resolution": 0.0953602929559979
+          },
+          "precision_at_top": {
+            "campaigns": 9,
+            "mean": 0.3202554526083938,
+            "median": 0.16666666666666666
+          }
+        },
+        "hydrophobicity_shift": {
+          "auc": {
+            "campaigns": 9,
+            "mean": 0.3957765273447367,
+            "median": 0.3143939393939394
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.2731396794694667,
+              0.08080395582454607
+            ],
+            "mean": -0.10422347265526337,
+            "parents": 9,
+            "resolution": 0.1769718176470064
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 9,
+            "mean": 0.030492060146994588,
+            "median": -0.02
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.07979211222868104,
+              0.14462225328705255
+            ],
+            "mean": 0.030492060146994588,
+            "parents": 9,
+            "resolution": 0.1122071827578668
+          },
+          "precision_at_top": {
+            "campaigns": 9,
+            "mean": 0.20014245014245013,
+            "median": 0.08333333333333333
+          }
+        },
+        "mutation_fitness": {
+          "auc": {
+            "campaigns": 9,
+            "mean": 0.6886943443205086,
+            "median": 0.7
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.07364004648052101,
+              0.29741220096463256
+            ],
+            "mean": 0.18869434432050863,
+            "parents": 9,
+            "resolution": 0.11188607724205576
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 9,
+            "mean": 0.08139105222245725,
+            "median": 0.04251700680272109
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.0005427014110487559,
+              0.1967977898229999
+            ],
+            "mean": 0.08139105222245725,
+            "parents": 9,
+            "resolution": 0.09812754420597557
+          },
+          "precision_at_top": {
+            "campaigns": 9,
+            "mean": 0.2510414422179128,
+            "median": 0.16666666666666666
+          }
+        },
+        "mutation_stability": {
+          "auc": {
+            "campaigns": 9,
+            "mean": 0.5948718298665597,
+            "median": 0.53125
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.0075819113895150775,
+              0.19909746619473065
+            ],
+            "mean": 0.09487182986655976,
+            "parents": 9,
+            "resolution": 0.10333968879212287
+          },
+          "campaigns_beating_chance_p05": 1,
+          "enrichment_over_chance": {
+            "campaigns": 9,
+            "mean": 0.03924256889750334,
+            "median": 0.03985507246376811
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.08455904498814416,
+              0.20472834700659162
+            ],
+            "mean": 0.03924256889750334,
+            "parents": 9,
+            "resolution": 0.1446436959973679
+          },
+          "precision_at_top": {
+            "campaigns": 9,
+            "mean": 0.2088929588929589,
+            "median": 0.08333333333333333
+          }
+        },
+        "random_baseline": {
+          "auc": {
+            "campaigns": 9,
+            "mean": 0.5,
+            "median": 0.5
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "parents": 9,
+            "resolution": 0.0
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 9,
+            "mean": -0.0005533383542868827,
+            "median": 0.0003484848484835712
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 9,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.0032662903545255372,
+              0.0015745774136282796
+            ],
+            "mean": -0.0005533383542868827,
+            "parents": 9,
+            "resolution": 0.0024204338840769085
+          },
+          "precision_at_top": {
+            "campaigns": 9,
+            "mean": 0.16909705164116867,
+            "median": 0.07657142857142796
+          }
+        }
+      },
+      "base_rate": {
+        "mean": 0.16965038999545556,
+        "median": 0.07407407407407407
+      },
+      "campaigns": 9,
+      "ddgun_versus_package": {
+        "auc_over_chance": {
+          "campaigns": 9,
+          "distinguishable_from_zero": true,
+          "interval_95": [
+            0.03327149041434753,
+            0.318845262662467
+          ],
+          "mean": 0.16879289999775668,
+          "parents": 9,
+          "resolution": 0.14278688612405974
+        },
+        "enrichment_over_chance": {
+          "campaigns": 9,
+          "distinguishable_from_zero": false,
+          "interval_95": [
+            -0.03703703703703704,
+            0.28347578347578345
+          ],
+          "mean": 0.11136249371543488,
+          "parents": 9,
+          "resolution": 0.16025641025641024
+        }
+      },
+      "leakage_safe_for_this_package": false,
+      "median_campaign_size": 46,
+      "structures": 9,
+      "variants": 331
+    },
+    "clean": {
+      "arms": {
+        "blosum62": {
+          "auc": {
+            "campaigns": 7,
+            "mean": 0.5189553029984689,
+            "median": 0.553030303030303
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.11171068040368955,
+              0.14393515470704413
+            ],
+            "mean": 0.01895530299846898,
+            "parents": 7,
+            "resolution": 0.12782291755536684
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "mean": 0.05752672262928539,
+            "median": 0.04251700680272109
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.04307307338519823,
+              0.1728405647973475
+            ],
+            "mean": 0.05752672262928539,
+            "parents": 7,
+            "resolution": 0.10795681909127286
+          },
+          "precision_at_top": {
+            "campaigns": 7,
+            "mean": 0.2622094991842891,
+            "median": 0.25
+          }
+        },
+        "ddgun_seq": {
+          "auc": {
+            "campaigns": 7,
+            "mean": 0.7938663144902727,
+            "median": 0.7978723404255319
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.1798932493381704,
+              0.3982376961100365
+            ],
+            "mean": 0.29386631449027273,
+            "parents": 7,
+            "resolution": 0.10917222338593305
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "mean": 0.17476130877143456,
+            "median": 0.12318840579710144
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.0647896521245861,
+              0.3022222875164052
+            ],
+            "mean": 0.17476130877143456,
+            "parents": 7,
+            "resolution": 0.11871631769590954
+          },
+          "precision_at_top": {
+            "campaigns": 7,
+            "mean": 0.37944408532643825,
+            "median": 0.3333333333333333
+          }
+        },
+        "hydrophobicity_shift": {
+          "auc": {
+            "campaigns": 7,
+            "mean": 0.47005087043448646,
+            "median": 0.48936170212765956
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.2137414637034698,
+              0.16339963160239654
+            ],
+            "mean": -0.029949129565513537,
+            "parents": 7,
+            "resolution": 0.18857054765293318
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "mean": 0.05264323077100362,
+            "median": -0.007541478129713397
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.07964604857709925,
+              0.19192871953976395
+            ],
+            "mean": 0.05264323077100362,
+            "parents": 7,
+            "resolution": 0.1357873840584316
+          },
+          "precision_at_top": {
+            "campaigns": 7,
+            "mean": 0.25732600732600736,
+            "median": 0.16666666666666666
+          }
+        },
+        "mutation_fitness": {
+          "auc": {
+            "campaigns": 7,
+            "mean": 0.6863387925520242,
+            "median": 0.7651515151515151
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.044064544142983185,
+              0.3294983242563888
+            ],
+            "mean": 0.18633879255202426,
+            "parents": 7,
+            "resolution": 0.14271689005670282
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "mean": 0.09767662874557806,
+            "median": 0.04251700680272109
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.0025856496444731586,
+              0.2337939128220458
+            ],
+            "mean": 0.09767662874557806,
+            "parents": 7,
+            "resolution": 0.11818978123325949
+          },
+          "precision_at_top": {
+            "campaigns": 7,
+            "mean": 0.30235940530058175,
+            "median": 0.3076923076923077
+          }
+        },
+        "mutation_stability": {
+          "auc": {
+            "campaigns": 7,
+            "mean": 0.5710159678459267,
+            "median": 0.53125
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.03900118698505796,
+              0.18586353162966068
+            ],
+            "mean": 0.07101596784592668,
+            "parents": 7,
+            "resolution": 0.11243235930735931
+          },
+          "campaigns_beating_chance_p05": 1,
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "mean": 0.03158095970873256,
+            "median": 0.0
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.12274660548317838,
+              0.23789425425732122
+            ],
+            "mean": 0.03158095970873256,
+            "parents": 7,
+            "resolution": 0.1803204298702498
+          },
+          "precision_at_top": {
+            "campaigns": 7,
+            "mean": 0.23626373626373626,
+            "median": 0.08333333333333333
+          }
+        },
+        "random_baseline": {
+          "auc": {
+            "campaigns": 7,
+            "mean": 0.5,
+            "median": 0.5
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "parents": 7,
+            "resolution": 0.0
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 7,
+            "mean": -0.0011336761456098854,
+            "median": 0.00029411764705936094
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 7,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.004464639300101837,
+              0.0013811562087360754
+            ],
+            "mean": -0.0011336761456098854,
+            "parents": 7,
+            "resolution": 0.002922897754418956
+          },
+          "precision_at_top": {
+            "campaigns": 7,
+            "mean": 0.20354910040939383,
+            "median": 0.1821666666666654
+          }
+        }
+      },
+      "base_rate": {
+        "mean": 0.2046827765550037,
+        "median": 0.18181818181818182
+      },
+      "campaigns": 7,
+      "ddgun_versus_package": {
+        "auc_over_chance": {
+          "campaigns": 7,
+          "distinguishable_from_zero": true,
+          "interval_95": [
+            0.07002618667732893,
+            0.38341434741572006
+          ],
+          "mean": 0.22285034664434605,
+          "parents": 7,
+          "resolution": 0.15669408036919558
+        },
+        "enrichment_over_chance": {
+          "campaigns": 7,
+          "distinguishable_from_zero": false,
+          "interval_95": [
+            -0.042717086834733894,
+            0.3553113553113553
+          ],
+          "mean": 0.143180349062702,
+          "parents": 7,
+          "resolution": 0.19901422107304462
+        }
+      },
+      "leakage_safe_for_this_package": true,
+      "median_campaign_size": 46,
+      "structures": 7,
+      "variants": 254
+    },
+    "clean_and_held": {
+      "arms": {
+        "blosum62": {
+          "auc": {
+            "campaigns": 8,
+            "mean": 0.5190858901236604,
+            "median": 0.5365151515151515
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.09277867965367967,
+              0.12989991359447003
+            ],
+            "mean": 0.01908589012366036,
+            "parents": 8,
+            "resolution": 0.11133929662407485
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 8,
+            "mean": 0.05595757542231784,
+            "median": 0.043745275888133026
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.03417775212851939,
+              0.15697424082973954
+            ],
+            "mean": 0.05595757542231784,
+            "parents": 8,
+            "resolution": 0.09557599647912947
+          },
+          "precision_at_top": {
+            "campaigns": 8,
+            "mean": 0.24431426416720534,
+            "median": 0.18452380952380953
+          }
+        },
+        "ddgun_seq": {
+          "auc": {
+            "campaigns": 8,
+            "mean": 0.7596330251789887,
+            "median": 0.7703647416413374
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.14207508692548587,
+              0.37587278313084765
+            ],
+            "mean": 0.2596330251789886,
+            "parents": 8,
+            "resolution": 0.11689884810268089
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 8,
+            "mean": 0.16151402877288884,
+            "median": 0.10571184995737425
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.0673201973096931,
+              0.28025095041901765
+            ],
+            "mean": 0.16151402877288884,
+            "parents": 8,
+            "resolution": 0.10646537655466227
+          },
+          "precision_at_top": {
+            "campaigns": 8,
+            "mean": 0.3498707175177763,
+            "median": 0.25
+          }
+        },
+        "hydrophobicity_shift": {
+          "auc": {
+            "campaigns": 8,
+            "mean": 0.43504451163017566,
+            "median": 0.4018778207607995
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.2368336449354809,
+              0.12187948028673834
+            ],
+            "mean": -0.06495548836982434,
+            "parents": 8,
+            "resolution": 0.1793565626111096
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 8,
+            "mean": 0.03680356766536891,
+            "median": -0.018476621417797875
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.08453234043524507,
+              0.16286640918993858
+            ],
+            "mean": 0.03680356766536891,
+            "parents": 8,
+            "resolution": 0.12369937481259183
+          },
+          "precision_at_top": {
+            "campaigns": 8,
+            "mean": 0.22516025641025642,
+            "median": 0.125
+          }
+        },
+        "mutation_fitness": {
+          "auc": {
+            "campaigns": 8,
+            "mean": 0.6880464434830212,
+            "median": 0.7325757575757575
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.06539240329562909,
+              0.31573581560283687
+            ],
+            "mean": 0.1880464434830212,
+            "parents": 8,
+            "resolution": 0.1251717061536039
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 8,
+            "mean": 0.0940649337502644,
+            "median": 0.05565003779289493
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": true,
+            "interval_95": [
+              0.005383006045227465,
+              0.21982783012194776
+            ],
+            "mean": 0.0940649337502644,
+            "parents": 8,
+            "resolution": 0.10722241203836015
+          },
+          "precision_at_top": {
+            "campaigns": 8,
+            "mean": 0.2824216224951519,
+            "median": 0.23717948717948717
+          }
+        },
+        "mutation_stability": {
+          "auc": {
+            "campaigns": 8,
+            "mean": 0.5646389718651859,
+            "median": 0.525625
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.028548387096774194,
+              0.16720170454545458
+            ],
+            "mean": 0.06463897186518584,
+            "parents": 8,
+            "resolution": 0.09787504582111439
+          },
+          "campaigns_beating_chance_p05": 1,
+          "enrichment_over_chance": {
+            "campaigns": 8,
+            "mean": 0.03623122334302459,
+            "median": 0.019927536231884056
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.10179727865606565,
+              0.21487344937975192
+            ],
+            "mean": 0.03623122334302459,
+            "parents": 8,
+            "resolution": 0.1583353640179088
+          },
+          "precision_at_top": {
+            "campaigns": 8,
+            "mean": 0.2245879120879121,
+            "median": 0.11309523809523808
+          }
+        },
+        "random_baseline": {
+          "auc": {
+            "campaigns": 8,
+            "mean": 0.5,
+            "median": 0.5
+          },
+          "auc_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "parents": 8,
+            "resolution": 0.0
+          },
+          "campaigns_beating_chance_p05": 0,
+          "enrichment_over_chance": {
+            "campaigns": 8,
+            "mean": -0.0006797973152394138,
+            "median": 0.00032130124777146607
+          },
+          "enrichment_over_chance_by_structure": {
+            "campaigns": 8,
+            "distinguishable_from_zero": false,
+            "interval_95": [
+              -0.0036550250782132034,
+              0.0016875547041542314
+            ],
+            "mean": -0.0006797973152394138,
+            "parents": 8,
+            "resolution": 0.0026712898911837174
+          },
+          "precision_at_top": {
+            "campaigns": 8,
+            "mean": 0.18767689142964808,
+            "median": 0.12936904761904666
+          }
+        }
+      },
+      "base_rate": {
+        "mean": 0.1883566887448875,
+        "median": 0.12794612794612795
+      },
+      "campaigns": 8,
+      "ddgun_versus_package": {
+        "auc_over_chance": {
+          "campaigns": 8,
+          "distinguishable_from_zero": true,
+          "interval_95": [
+            0.05673701298701299,
+            0.34381186856306967
+          ],
+          "mean": 0.1949940533138028,
+          "parents": 8,
+          "resolution": 0.14353742778802833
+        },
+        "enrichment_over_chance": {
+          "campaigns": 8,
+          "distinguishable_from_zero": false,
+          "interval_95": [
+            -0.04350490196078432,
+            0.3231994720965309
+          ],
+          "mean": 0.12528280542986425,
+          "parents": 8,
+          "resolution": 0.1833521870286576
+        }
+      },
+      "leakage_safe_for_this_package": false,
+      "median_campaign_size": 36.5,
+      "structures": 8,
+      "variants": 281
+    }
+  },
+  "seed": 20260903,
+  "sign_check": {
+    "agrees": true,
+    "expected_sign": 1,
+    "spearman_ddgun_against_measured": 0.3984976754625882
+  },
+  "top_fraction": 0.25
+}

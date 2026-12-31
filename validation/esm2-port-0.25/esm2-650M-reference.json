@@ -1,0 +1,202 @@
+{
+  "agreement_tolerance": 0.01,
+  "assays": 38,
+  "mean_per_assay_spearman": 0.446647,
+  "model": "facebook/esm2_t33_650M_UR50D",
+  "per_assay": {
+    "A0A2Z5U3Z0_9INFA_Doud_2016": {
+      "parent_length": 565,
+      "spearman": 0.49631631665265274,
+      "variants": 5000
+    },
+    "A0A2Z5U3Z0_9INFA_Wu_2014": {
+      "parent_length": 565,
+      "spearman": 0.45223542750505874,
+      "variants": 2350
+    },
+    "ADRB2_HUMAN_Jones_2020": {
+      "parent_length": 413,
+      "spearman": 0.503223295744932,
+      "variants": 5000
+    },
+    "ANCSZ_Hobbs_2022": {
+      "parent_length": 627,
+      "spearman": 0.594756126888023,
+      "variants": 4670
+    },
+    "C6KNH7_9INFA_Lee_2018": {
+      "parent_length": 566,
+      "spearman": 0.4593392066405924,
+      "variants": 5000
+    },
+    "CALM1_HUMAN_Weile_2017": {
+      "parent_length": 149,
+      "spearman": 0.20998649536264183,
+      "variants": 1813
+    },
+    "CBPA2_HUMAN_Tsuboyama_2023_1O6X": {
+      "parent_length": 72,
+      "spearman": 0.7622452520136381,
+      "variants": 2068
+    },
+    "CBS_HUMAN_Sun_2020": {
+      "parent_length": 551,
+      "spearman": 0.33026805583488283,
+      "variants": 5000
+    },
+    "CCR5_HUMAN_Gill_2023": {
+      "parent_length": 352,
+      "spearman": 0.3526375552198986,
+      "variants": 5000
+    },
+    "CD19_HUMAN_Klesmith_2019_FMC_singles": {
+      "parent_length": 556,
+      "spearman": 0.06726985996309805,
+      "variants": 3269
+    },
+    "CP2C9_HUMAN_Amorosi_2021_abundance": {
+      "parent_length": 490,
+      "spearman": 0.6301933805988599,
+      "variants": 5000
+    },
+    "CP2C9_HUMAN_Amorosi_2021_activity": {
+      "parent_length": 490,
+      "spearman": 0.6749081105495112,
+      "variants": 5000
+    },
+    "DLG4_HUMAN_Faure_2021": {
+      "parent_length": 724,
+      "spearman": 0.5243030839089714,
+      "variants": 5000
+    },
+    "DLG4_RAT_McLaughlin_2012": {
+      "parent_length": 724,
+      "spearman": 0.43911673104490817,
+      "variants": 1576
+    },
+    "GCN4_YEAST_Staller_2018": {
+      "parent_length": 281,
+      "spearman": 0.26185108266506096,
+      "variants": 2638
+    },
+    "GLPA_HUMAN_Elazar_2016": {
+      "parent_length": 150,
+      "spearman": 0.4065149450423912,
+      "variants": 245
+    },
+    "GRB2_HUMAN_Faure_2021": {
+      "parent_length": 217,
+      "spearman": 0.673977049062602,
+      "variants": 5000
+    },
+    "HEM3_HUMAN_Loggerenberg_2023": {
+      "parent_length": 361,
+      "spearman": 0.3823393679850792,
+      "variants": 5000
+    },
+    "HMDH_HUMAN_Jiang_2019": {
+      "parent_length": 888,
+      "spearman": 0.5074090682831865,
+      "variants": 5000
+    },
+    "IF1_ECOLI_Kelsic_2016": {
+      "parent_length": 72,
+      "spearman": 0.579384904293401,
+      "variants": 1367
+    },
+    "KKA2_KLEPN_Melnikov_2014": {
+      "parent_length": 264,
+      "spearman": 0.6012239172711252,
+      "variants": 4270
+    },
+    "MK01_HUMAN_Brenan_2016": {
+      "parent_length": 360,
+      "spearman": 0.16390789337231576,
+      "variants": 5000
+    },
+    "MTH3_HAEAE_RockahShmuel_2015": {
+      "parent_length": 330,
+      "spearman": 0.5017549437085009,
+      "variants": 1777
+    },
+    "MTHR_HUMAN_Weile_2021": {
+      "parent_length": 656,
+      "spearman": 0.3256117319098354,
+      "variants": 5000
+    },
+    "NRAM_I33A0_Jiang_2016": {
+      "parent_length": 453,
+      "spearman": 0.16632963379388824,
+      "variants": 298
+    },
+    "NUSG_MYCTU_Tsuboyama_2023_2MI6": {
+      "parent_length": 55,
+      "spearman": 0.48371042175419166,
+      "variants": 1380
+    },
+    "OTU7A_HUMAN_Tsuboyama_2023_2L2D": {
+      "parent_length": 42,
+      "spearman": 0.3338255550030533,
+      "variants": 635
+    },
+    "POLG_DEN26_Suphatrakul_2023": {
+      "parent_length": 900,
+      "spearman": 0.1131046667096347,
+      "variants": 5000
+    },
+    "PRKN_HUMAN_Clausen_2023": {
+      "parent_length": 465,
+      "spearman": 0.5193880539399874,
+      "variants": 5000
+    },
+    "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR": {
+      "parent_length": 365,
+      "spearman": 0.3218782731781427,
+      "variants": 3344
+    },
+    "Q53Z42_HUMAN_McShan_2019_expression": {
+      "parent_length": 365,
+      "spearman": 0.5595720712333379,
+      "variants": 3344
+    },
+    "Q837P4_ENTFA_Meier_2023": {
+      "parent_length": 589,
+      "spearman": 0.5108670250555352,
+      "variants": 697
+    },
+    "RAF1_HUMAN_Zinkus-Boltz_2019": {
+      "parent_length": 648,
+      "spearman": 0.44900011756433184,
+      "variants": 297
+    },
+    "RD23A_HUMAN_Tsuboyama_2023_1IFY": {
+      "parent_length": 44,
+      "spearman": 0.46948471358983423,
+      "variants": 1019
+    },
+    "SPA_STAAU_Tsuboyama_2023_1LP1": {
+      "parent_length": 55,
+      "spearman": 0.3949187280401211,
+      "variants": 2105
+    },
+    "SR43C_ARATH_Tsuboyama_2023_2N88": {
+      "parent_length": 48,
+      "spearman": 0.6758300412460486,
+      "variants": 1583
+    },
+    "UBE4B_MOUSE_Starita_2013": {
+      "parent_length": 1173,
+      "spearman": 0.41340554443027466,
+      "variants": 899
+    },
+    "VILI_CHICK_Tsuboyama_2023_1YU5": {
+      "parent_length": 65,
+      "spearman": 0.6604807261689513,
+      "variants": 2568
+    }
+  },
+  "provenance": "produced by the ESM-2 trial that motivated protein_audit.esm2, outside this repository and with the real weights. It is retained as the fixture the port must reproduce: the port was written from that code and has never been run.",
+  "schema_version": "protein-audit-esm2-port-reference/1.0",
+  "scoring": "wild-type marginals, summed log p(mutant) - log p(wild type) over the substitutions of a variant",
+  "variants": 119212
+}

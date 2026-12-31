@@ -1,0 +1,151 @@
+{
+  "base": "every held assay with at least 100 multi-site variants whose constituent singles are all present in the same assay and scored by the same released model",
+  "conclusion": "across 7 libraries and 6,450 multi-site variants the model's output is reproduced by the mean of its single-mutant scores at Spearman +0.7499. The measured outcomes are reproduced the same way at +0.7461. The model is +0.0039 more additive than the biology, which the resampled interval does not separate from zero.",
+  "not_the_original_sample": "the claim names no library and no script; the 3,600-variant sample cannot be identified, so this re-measures the phenomenon on a stated base",
+  "other_score_columns": {
+    "endpoint_rank_score": {
+      "mean": 0.7731589502527338,
+      "range": [
+        0.17098468364832628,
+        0.9545427558456785
+      ]
+    },
+    "global_calibrated_probability": {
+      "mean": 0.7635841114894679,
+      "range": [
+        0.5093608992734049,
+        0.9084379645388272
+      ]
+    },
+    "global_rank_score": {
+      "mean": 0.7499374565930316,
+      "range": [
+        0.4971649964407783,
+        0.9012382367533022
+      ]
+    }
+  },
+  "per_assay": [
+    {
+      "assay": "CBPA2_HUMAN_Tsuboyama_2023_1O6X",
+      "covered_multi_site_variants": 711,
+      "endpoint_rank_score": 0.8745640773416913,
+      "global_calibrated_probability": 0.9084379645388272,
+      "global_rank_score": 0.9012382367533022,
+      "measured": 0.7667209200302082,
+      "singles_present": 1357,
+      "sites": [
+        2
+      ]
+    },
+    {
+      "assay": "DLG4_HUMAN_Faure_2021",
+      "covered_multi_site_variants": 2088,
+      "endpoint_rank_score": 0.9545427558456785,
+      "global_calibrated_probability": 0.8952765596478806,
+      "global_rank_score": 0.8882724631065908,
+      "measured": 0.8569921022675976,
+      "singles_present": 915,
+      "sites": [
+        2
+      ]
+    },
+    {
+      "assay": "NUSG_MYCTU_Tsuboyama_2023_2MI6",
+      "covered_multi_site_variants": 361,
+      "endpoint_rank_score": 0.8484063351497969,
+      "global_calibrated_probability": 0.5941308349176617,
+      "global_rank_score": 0.5480467775642991,
+      "measured": 0.7249593159986328,
+      "singles_present": 1019,
+      "sites": [
+        2
+      ]
+    },
+    {
+      "assay": "RD23A_HUMAN_Tsuboyama_2023_1IFY",
+      "covered_multi_site_variants": 221,
+      "endpoint_rank_score": 0.8867965697944572,
+      "global_calibrated_probability": 0.8849221040419313,
+      "global_rank_score": 0.8883910517923475,
+      "measured": 0.8023280376221553,
+      "singles_present": 798,
+      "sites": [
+        2
+      ]
+    },
+    {
+      "assay": "SPA_STAAU_Tsuboyama_2023_1LP1",
+      "covered_multi_site_variants": 1070,
+      "endpoint_rank_score": 0.17098468364832628,
+      "global_calibrated_probability": 0.6481215628289467,
+      "global_rank_score": 0.6257551048652624,
+      "measured": 0.6076005888222944,
+      "singles_present": 1035,
+      "sites": [
+        2
+      ]
+    },
+    {
+      "assay": "SR43C_ARATH_Tsuboyama_2023_2N88",
+      "covered_multi_site_variants": 694,
+      "endpoint_rank_score": 0.9501252993185335,
+      "global_calibrated_probability": 0.9048388551776232,
+      "global_rank_score": 0.90069356562864,
+      "measured": 0.8038308452754993,
+      "singles_present": 889,
+      "sites": [
+        2
+      ]
+    },
+    {
+      "assay": "VILI_CHICK_Tsuboyama_2023_1YU5",
+      "covered_multi_site_variants": 1305,
+      "endpoint_rank_score": 0.7266929306706529,
+      "global_calibrated_probability": 0.5093608992734049,
+      "global_rank_score": 0.4971649964407783,
+      "measured": 0.6601345565907751,
+      "singles_present": 1202,
+      "sites": [
+        2
+      ]
+    }
+  ],
+  "question": "mutation_interaction.py withholds the multi-site rank on the basis of an unrecorded claim that the model's multi-site output is reproduced by the mean of its single-mutant scores at Spearman 0.88-0.94. This measures it, and measures the same statistic on the outcomes so the model's additivity has something to be compared against",
+  "reproduction": {
+    "claim_is_representative": false,
+    "claimed_range": [
+      0.88,
+      0.94
+    ],
+    "libraries": 7,
+    "libraries_inside_the_claimed_range": 4,
+    "note": "the original sample was not recorded, so this is the phenomenon re-measured on a stated base rather than the same number recomputed"
+  },
+  "schema_version": "protein-audit-additivity/1.0",
+  "score_columns_checked": [
+    "global_rank_score",
+    "global_calibrated_probability",
+    "endpoint_rank_score"
+  ],
+  "summary": {
+    "excess_additivity_interval_95": [
+      -0.08757027681886338,
+      0.08008619554780992
+    ],
+    "excess_additivity_mean": 0.003856547077722491,
+    "excess_distinguishable_from_zero": false,
+    "libraries": 7,
+    "measured_mean": 0.746080909515309,
+    "measured_range": [
+      0.6076005888222944,
+      0.8569921022675976
+    ],
+    "model_mean": 0.7499374565930316,
+    "model_range": [
+      0.4971649964407783,
+      0.9012382367533022
+    ],
+    "variants": 6450
+  }
+}

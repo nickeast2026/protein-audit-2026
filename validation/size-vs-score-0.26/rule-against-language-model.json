@@ -1,0 +1,43 @@
+{
+  "contrasts": {
+    "ensemble_minus_language_model": {
+      "assays": 38,
+      "better_on": 20,
+      "distinguishable_from_zero": true,
+      "interval_95": [
+        0.004415628304533434,
+        0.12305144833291422
+      ],
+      "mean_difference": 0.06111871224660433,
+      "median_difference": 0.019084096325584873,
+      "median_distinguishable_from_zero": false,
+      "median_interval_95": [
+        -0.02436859653506923,
+        0.07600451767046312
+      ]
+    },
+    "rule_minus_language_model": {
+      "assays": 38,
+      "better_on": 17,
+      "distinguishable_from_zero": false,
+      "interval_95": [
+        -0.03977669958184478,
+        0.07678910129808905
+      ],
+      "mean_difference": 0.01627005373834578,
+      "median_difference": -0.0034398194020928974,
+      "median_distinguishable_from_zero": false,
+      "median_interval_95": [
+        -0.04669532204547147,
+        0.039902812698985685
+      ]
+    }
+  },
+  "draws": 4000,
+  "language_model": "ESM2_650M",
+  "method": "paired bootstrap over the 38 held assays, 4,000 draws, using the per-assay Spearman values both records already commit. Nothing is rescored",
+  "question": "the size record puts a 362-byte rule above a gigabyte-scale language model by two point estimates. This asks whether that difference is distinguishable, on the same assays, paired",
+  "reading": "a difference that does not clear zero means these 38 assays cannot separate the two, which is a statement about the evidence rather than about the artifacts. The size argument does not depend on this contrast: an artifact thousands of times smaller that merely draws with a large one is the same point",
+  "schema_version": "protein-audit-rule-against-language-model/1.0",
+  "seed": 20260907
+}
