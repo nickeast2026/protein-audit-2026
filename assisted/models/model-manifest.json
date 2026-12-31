@@ -1,0 +1,45 @@
+{
+  "schema": "protein-audit-assisted-v11/1",
+  "model_names": [
+    "global",
+    "activity",
+    "binding",
+    "expression",
+    "stability",
+    "organismal_fitness"
+  ],
+  "native_features": 213,
+  "esm_features": 6,
+  "sklearn_version": "1.9.0",
+  "numpy_version": "2.5.1",
+  "wall_seconds": 306.7838597999653,
+  "maximum_test_score_difference": 2.9801637269066816e-08,
+  "scope": "Historical development recipe. Candidate-cohort rank normalization and endpoint specialists.",
+  "training_source": "Recovered ProteinGym v1.3 historical split and ESM-2 feature caches. Post hoc development evaluation.",
+  "files": {
+    "activity.pkl": {
+      "bytes": 1632411,
+      "sha256": "ed8bfadef258d7c1033e6639d28210186b4db3e89f8a0770c930dedf3eed7b36"
+    },
+    "binding.pkl": {
+      "bytes": 1502977,
+      "sha256": "df917ad436105509a9c158005ffeda2e98cbd0301672915626ad04ed720c9b4c"
+    },
+    "expression.pkl": {
+      "bytes": 1542874,
+      "sha256": "35dd507badc06818f916fa190b8a878b4367ce94549b62faf858ff05737427c1"
+    },
+    "global.pkl": {
+      "bytes": 1709596,
+      "sha256": "47372569da011ffe9f3df7aea09a6ddfb9b2b4ee97840a21a1c71fdd8e0bb74e"
+    },
+    "organismal_fitness.pkl": {
+      "bytes": 1683668,
+      "sha256": "0c0c7770e3e478ca23abdea8072cca4ca7ffbb9cadb0424bdee07ec910b4e4dc"
+    },
+    "stability.pkl": {
+      "bytes": 1688092,
+      "sha256": "adcf96e477a544c500297555d8a7a8cf94ad752ac932065fe386fffbfcdb4da9"
+    }
+  }
+}
