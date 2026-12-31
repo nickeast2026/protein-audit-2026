@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "reference_sequence": "AKDEF",
+  "uniprot_accession": null,
+  "function": {
+    "name": "Synthetic demonstration enzyme",
+    "description": "Synthetic annotation used only to demonstrate residue mapping; it is not a biological function claim."
+  },
+  "domains": [
+    {
+      "accession": "DEMO0001",
+      "name": "Synthetic demonstration domain",
+      "source": "demonstration fixture",
+      "start": 1,
+      "end": 5,
+      "confidence": "high"
+    }
+  ],
+  "sites": [
+    {
+      "site_id": "demo_catalytic_lysine",
+      "label": "Synthetic catalytic lysine",
+      "site_type": "active_site",
+      "cofactor": "ZN",
+      "source": "demonstration fixture",
+      "evidence": "synthetic",
+      "confidence": "high",
+      "residues": [
+        {"position": 2, "residue": "K", "role": "demonstration general base"}
+      ]
+    }
+  ]
+}

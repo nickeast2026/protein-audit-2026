@@ -1,0 +1,9 @@
+HEADER    SYNTHETIC PROTEIN AUDIT DEMONSTRATION
+ATOM      1  CA  ALA A   1       0.000   0.000   0.000  1.00 20.00           C
+ATOM      2  CA  LYS A   2       3.000   0.000   0.000  1.00 21.00           C
+ATOM      3  NZ  LYS A   2       4.000   0.000   0.000  1.00 21.00           N
+ATOM      4  CA  ASP A   3       6.000   0.000   0.000  1.00 22.00           C
+ATOM      5  CA  GLU A   4       9.000   0.000   0.000  1.00 23.00           C
+ATOM      6  CA  PHE A   5      12.000   0.000   0.000  1.00 24.00           C
+HETATM    7 ZN    ZN A 101       4.500   0.000   0.000  1.00 15.00          ZN
+END

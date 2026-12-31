@@ -1,0 +1,95 @@
+{
+  "created_by": {
+    "package": "protein-audit",
+    "version": "0.7.1"
+  },
+  "description": "Synthetic fixture for testing function inference, site perturbation, structures and unrelated negatives; not biological evidence.",
+  "entry_count": 1,
+  "function_library": {
+    "entries": [
+      {
+        "domains": [
+          {
+            "accession": "DEMO0001",
+            "confidence": "high",
+            "end": 5,
+            "name": "Synthetic demonstration domain",
+            "source": "demonstration fixture",
+            "start": 1
+          }
+        ],
+        "entry_id": "Synthetic demonstration enzyme",
+        "function": {
+          "description": "Synthetic annotation used only to demonstrate residue mapping; it is not a biological function claim.",
+          "name": "Synthetic demonstration enzyme"
+        },
+        "reference_sequence": "AKDEF",
+        "schema_version": "1.0",
+        "sites": [
+          {
+            "cofactor": "ZN",
+            "confidence": "high",
+            "evidence": "synthetic",
+            "label": "Synthetic catalytic lysine",
+            "residues": [
+              {
+                "position": 2,
+                "residue": "K",
+                "role": "demonstration general base"
+              }
+            ],
+            "site_id": "demo_catalytic_lysine",
+            "site_type": "active_site",
+            "source": "demonstration fixture"
+          }
+        ],
+        "uniprot_accession": null
+      }
+    ],
+    "entry_count": 1,
+    "schema_version": "protein-audit-function-library/1.0",
+    "search_index": {
+      "entry_kmer_counts": [
+        3
+      ],
+      "entry_lengths": [
+        5
+      ],
+      "k": 3,
+      "method": "unique-amino-acid-kmer-inverted-index",
+      "postings": {
+        "AKD": [
+          0
+        ],
+        "DEF": [
+          0
+        ],
+        "KDE": [
+          0
+        ]
+      }
+    }
+  },
+  "integrity": {
+    "function_library_sha256": "50f4f3c63bba6d5893567e535a1d2320c79a06e12f5b2216fe3436952b75c2ba",
+    "payload_sha256": "80b06fd1ef9cd336f8dfac5ff7245407f72aca9ddfea57ab41b28f28b7525d63",
+    "reference_assets_sha256": "bb4ac394b5d3cb0a94f4a1854979f855c046f5d3bce9a016c1822758ebb83291"
+  },
+  "name": "Synthetic demonstration family",
+  "reference_assets": {
+    "Synthetic demonstration enzyme": {
+      "reference_identifier": "synthetic_parent",
+      "structure": "HEADER    SYNTHETIC PROTEIN AUDIT DEMONSTRATION\nATOM      1  CA  ALA A   1       0.000   0.000   0.000  1.00 20.00           C\nATOM      2  CA  LYS A   2       3.000   0.000   0.000  1.00 21.00           C\nATOM      3  NZ  LYS A   2       4.000   0.000   0.000  1.00 21.00           N\nATOM      4  CA  ASP A   3       6.000   0.000   0.000  1.00 22.00           C\nATOM      5  CA  GLU A   4       9.000   0.000   0.000  1.00 23.00           C\nATOM      6  CA  PHE A   5      12.000   0.000   0.000  1.00 24.00           C\nHETATM    7 ZN    ZN A 101       4.500   0.000   0.000  1.00 15.00          ZN\nEND\n",
+      "structure_chain": "A",
+      "structure_kind": "experimental"
+    }
+  },
+  "schema_version": "protein-audit-function-pack/1.0",
+  "sources": [
+    {
+      "kind": "reference_bundle",
+      "name": "functional-demo.pa-reference.json",
+      "sha256": "f487ac1730fd2e4e06759e84d5dd005fb451703d4c48451690c119c411488720"
+    }
+  ]
+}

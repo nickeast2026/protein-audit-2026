@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protein-audit"
+version = "0.29.1"
+description = "Offline protein variant prioritization"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Nicholas East"}]
+license = "GPL-3.0-or-later"
+license-files = ["COPYING", "vendor/protein-sol/NOTICE.md"]
+dependencies = []
+
+[project.optional-dependencies]
+assisted = ["numpy==2.5.1", "scipy==1.18.0", "scikit-learn==1.9.0"]
+netsolp = ["numpy>=1.26", "onnxruntime>=1.17"]
+esm2 = ["torch>=2.2", "transformers>=4.40"]
+propka = ["propka>=3.5"]
+ddgun = ["ddgun>=0.0.2", "biopython", "pandas"]
+profiles = ["pyhmmer>=0.10"]
+
+[project.scripts]
+protein-audit = "protein_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+protein_audit = [
+    "model_data/developability_prescreen_v1.json.gz",
+    "model_data/evolution_structure_mutation_fitness_v1.json.gz",
+    "model_data/miniprotein_stability_v1.json.gz",
+    "model_data/mutation_fitness_v2.json.gz",
+    "model_data/mutation_stability_v1.json.gz",
+    "model_data/structure_mutation_fitness_v1.json.gz",
+]
